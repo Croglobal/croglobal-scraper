@@ -1,8 +1,830 @@
 {
-  "last_run_utc": "2026-12-09T12:40:31.176108+00:00",
-  "items_total": 592,
-  "items_added_this_run": 110,
+  "last_run_utc": "2026-12-10T03:38:48.353327+00:00",
+  "items_total": 509,
+  "items_added_this_run": 139,
   "items": [
+    {
+      "source": "Google News HR",
+      "title": "Nasdaq futures tumble 1.7%, reversing earlier gains, as traders assess Fed's hawkish rate outlook: Live updates - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9MM3lHaktGMWtzcWdKcE1EcVRFZy1uUnJGdVBPUE5DMl8welBWVTRDa1NJNXBzUVFmbGRfNnU1ME16ZU93UXd4czJOY05aczNXMGlHSVZyM3J6cF9tRDd5VGFQQXprUnIxUjRCZzZEMU13Y19pWUdR0gF8QVVfeXFMTXY4RVJ4XzgzOG42cFpLUTBqQlJPR1dJMThqSjRGX3dZU1JnRjdiUXBLRzlmeTNOWnBndGpHVzlJaHlTSUVmSlJEZTVfcVA4VXNENEhMVTRiNFcxWG0yNnRXdGxVVVcyYlMzZklCaE9LZ05wLVdUTHRIR01PcA?oc=5",
+      "published_utc": "2026-12-10T03:30:36+00:00"
+    },
+    {
+      "source": "Tportal",
+      "title": "Samsung kupuje američkog proizvođača rashladnih sustava za 14,5 milijardi dolara",
+      "link": "https://www.tportal.hr/tehno/clanak/samsung-kupuje-americkog-proizvodaca-rashladnih-sustava-za-14-5-milijardi-dolara-20261209",
+      "published_utc": "2026-12-10T03:00:00+00:00"
+    },
+    {
+      "source": "Google News HR",
+      "title": "House passes bill that would ban lawmakers from buying stocks - NPR",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBZRllrSXg0WUtQZDRiTXByUmwtdmtrVmFuV1FWblVidDZfU2tHV3ZrVUhFN1pzdkYzWFdpOXN3SDZYV1NaWkluc0RuQXBiZzBwM1FNVzlOV1pMTmhwaElMSmh5eG9LUHQyQnY2MGRFQWxyTTNhX0JrRmh5cw?oc=5",
+      "published_utc": "2026-12-10T02:07:07+00:00"
+    },
+    {
+      "source": "Tportal",
+      "title": "AI na poslu ne ispunjava sva očekivanja: Radnici u eurozoni otkrili što im najviše smeta",
+      "link": "https://www.tportal.hr/tehno/clanak/ai-na-poslu-ne-ispunjava-sva-ocekivanja-radnici-u-eurozoni-otkrili-sto-im-najvise-smeta-20261209",
+      "published_utc": "2026-12-10T02:00:00+00:00"
+    },
+    {
+      "source": "Google News HR",
+      "title": "A 99-story skyscraper is struck as Houthis attack symbols of Saudi power - The Washington Post",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcEFDcW9uMzVseXJFall2Y1BIbXVrWlloV21aNlR2b0JvMjJXYVczUTdCTGFlTDQ3VlVSRDN0enlvalItYW14dHVUd3FvX2ZaaDNsZDNLR1o2Qk1XMzJoTUFTalIzMXZvTEFPVkljbWhnMkVGdkZaV1FJTzVUVG51YmR6d2dpSjJRQ2lZcDlNOEhxNHRMX1BTdmFmd0Z2YUlUMkE?oc=5",
+      "published_utc": "2026-12-10T01:43:08+00:00"
+    },
+    {
+      "source": "Tportal",
+      "title": "Bijesni navijači Arsenala pronašli krivca za potop protiv Reala: 'Beskorisna katastrofa'",
+      "link": "https://www.tportal.hr/sport/clanak/bijesni-navijaci-arsenala-pronasli-krivca-za-potop-protiv-reala-beskorisna-katastrofa-20261210",
+      "published_utc": "2026-12-10T01:42:00+00:00"
+    },
+    {
+      "source": "Google News HR",
+      "title": "Cousin of Chinese chef killed in New York says family is struggling to accept his death - AP News",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNN1VlMEZfeVBuSTZ2clBYQTM5NnRoMEZYTGV1VlQ5UU9yMVFhc2tnSXlOemhtOV9EdFcydDd0dWo5Q1RHc1luWE1YV1ZIQjJMajdWRThVa2N4eFlSLVZDTURCS3JpZlJ3bEdmUkU5YUllbTVHQTg4NlRyZ3AyRnJocEx3alRVczdSNUFNVUhyQkJ3Z1Z1UTQ1dEUxRmFQSHYw?oc=5",
+      "published_utc": "2026-12-10T01:07:00+00:00"
+    },
+    {
+      "source": "Tportal",
+      "title": "Šef Marvela: 'Umjetna inteligencija neće pisati priče ni zamjenjivati glumce'",
+      "link": "https://www.tportal.hr/kultura/clanak/sef-marvela-umjetna-inteligencija-nece-pisati-price-ni-zamjenjivati-glumce-20261209",
+      "published_utc": "2026-12-10T01:00:00+00:00"
+    },
+    {
+      "source": "Google News HR",
+      "title": "Ukraine’s Radical Idea for Arming Its Military: Let Soldiers Buy Their Own Weapons - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPamxXQnIwNWZXRGlWR1ptNzNrcmpob1RPQUpnMjlyY09BcmV0N25QTzFsZUpLd24za0xFdXJHdnZKaW04QlV5Tk9ZNDhfTkUtY2xXNlNwWlJ2Y1d6Z2dOcW5mVjFjRGVLMnZ4RXg1cEF5MExBN29uelJyV0E4V0NfMW1iNDBpc0taY3o5Zmg1WjAyZl92UERhVldLOV81aWt3Qm9FLVpLWU83NTlxMTFDdzRlTWRtZw?oc=5",
+      "published_utc": "2026-12-10T01:00:00+00:00"
+    },
+    {
+      "source": "Google News HR",
+      "title": "Trump administration removes American Bar Association as official accreditor of law schools - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRjh2UDhpQ21ORTFuc2h3aE5tS3d1YjM1czNwOUNwWnFxOWxyS2UzRkVRMnFuZ3hyQU81akozYjRKWnY4bEZEOVNLcnR2YUhhVEtYN015UUhXQUh0OVltZGdvRjd5U1JaNE50N3F4bmlRS25SSURTVGZ5NDdkV1ZQajY5VEtVMHozZlFzNVotZTdEdFdaZ05KbXU2R3YwRF9uN1RiRVJRcHljbWx2Nkd5dHRza2FmQQ?oc=5",
+      "published_utc": "2026-12-10T00:53:00+00:00"
+    },
+    {
+      "source": "Google News HR",
+      "title": "Fed Raises Rates as Officials Signal More Increases Ahead - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XSnNJM2F1NXczSzhLeHJiZHZsVXhsREFhZzZza3RNUzFZdjF0ZEtvMVpBblFFaEZpc2FEdE5LMGxid1gybllqLVJxQkZZNWY5THZjS2pjV2xWemp4YVBXbVJxQm1QaDVKQ0ZfQ01lSjhKMnhSRkFmVWpTbUh1Zw?oc=5",
+      "published_utc": "2026-12-10T00:44:30+00:00"
+    },
+    {
+      "source": "Tportal",
+      "title": "Od sudara u orbiti do onečišćenja atmosfere: Zašto znanstvenike brine milijun Muskovih satelita",
+      "link": "https://www.tportal.hr/no-planet-b/clanak/od-sudara-u-orbiti-do-oneciscenja-atmosfere-zasto-znanstvenike-brine-milijun-muskovih-satelita-20261209",
+      "published_utc": "2026-12-10T00:00:00+00:00"
+    },
+    {
+      "source": "Google News HR",
+      "title": "Senate Democrats block ‘shell bill’ to fund government, avoid shutdown - The Hill",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZXpsY1ItR2VfVGw3NmhCNmMzRTJFdGtjNDJXSHZZM0g5TkhoRHdwRU13T3EtTl93UUFqWjRGTkFmOC1TTVlESWRlNkVaYTlUaXlyZHVIS3llMG90TDZYR0lTUnBUdlZPQTVJelUycUhzV21fUlA4MGNpbkhJU0N5ZndPMjQxS09RMEYwR1p2d9IBlAFBVV95cUxNNDVSSFFiMzdFQU5pNW5nRUJ4aThoRFllZ1M3Z29VOUwtWFVrSmJwMzUxVi1qOHlocTk2cHRkMFowNkxCQ19RWFpnV1lGLUFNX2VSbUI0cUhaX1dmUDlyWjBTb2o1Yi1KX2dQOXV2MWhqampvYnV3S29uRTY2VUFCd3RmS3I0cGFYZW9kSjNKb3dBTjhF?oc=5",
+      "published_utc": "2026-12-09T23:58:00+00:00"
+    },
+    {
+      "source": "Google News HR",
+      "title": "Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker - NPR",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE44dnVLMG9IS2k0a2J4X1dTM0tNc1lybXhsZ0xwSmo1OVJGYlNlMWF3bDBOcWpIMjNvS3FwWTVleGtOR3hfdnRLeFdCVDl1MVRpVWZ5ME1qczQwTXljTmhZR3JlZXFrNXlnWE1HX3I0bEQxeWhhTi1Ub1MyMA?oc=5",
+      "published_utc": "2026-12-09T23:47:39+00:00"
+    },
+    {
+      "source": "Google News HR",
+      "title": "It's a big problem that College Football Playoff selection committee keeps getting their picks wrong | OutKick - Fox News",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPN1lSSDY1R3hNS3psOXVBVnpaYTdLUEZpVXpjZTc0VHV2Vi1GdENLem5MNm1TWk9kek5ta2NDMl9pNkpuekxPMzQ1Q1VEWjZhRlozUnhNYTB2a2h2QW5MMUN1b2NWTjhJTFNRMXEtUGlFQTN3XzRFVmcyZTFoUllFNXlLLXRfZzZKZzJtbkpaUlJRR01QOXh2NU8xUVVJZVNOT1gzQ2hGb1BMczEyaFRPS0VKNm5TZnBFNVdEa1NR?oc=5",
+      "published_utc": "2026-12-09T23:42:56+00:00"
+    },
+    {
+      "source": "Tportal",
+      "title": "Pogledajte kako je Vatreni zabio u spektakularnoj pobjedi, a ono što je napravio svjetski prvak priča je večeri Lige prvaka",
+      "link": "https://www.tportal.hr/sport/clanak/pogledajte-kako-je-vatreni-zabio-u-spektakularnoj-pobjedi-a-ono-sto-je-napravio-svjetski-prvak-prica-je-veceri-lige-prvaka-20261210",
+      "published_utc": "2026-12-09T23:33:00+00:00"
+    },
+    {
+      "source": "Tportal",
+      "title": "Umro Hans Peter Stihl, čovjek koji je motornim pilama osvojio svijet",
+      "link": "https://www.tportal.hr/vijesti/clanak/umro-hans-peter-stihl-covjek-koji-je-motornim-pilama-osvojio-svijet-20261210",
+      "published_utc": "2026-12-09T23:16:00+00:00"
+    },
+    {
+      "source": "Tportal",
+      "title": "Oduševljeni Nijemci se klanjaju Niki Kovaču: Pogledajte što je napravio dok je gubio od talijanskog prvaka",
+      "link": "https://www.tportal.hr/sport/clanak/odusevljeni-nijemci-se-klanjaju-niki-kovacu-pogledajte-sto-je-napravio-dok-je-gubio-od-talijanskog-prvaka-20261210",
+      "published_utc": "2026-12-09T23:11:00+00:00"
+    },
+    {
+      "source": "Google News HR",
+      "title": "Top Commander Pushed for More Planning in Secret Message Before War - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Ibmg1YXpaS01aTFdCM21Dd1NUcjNhU0UyMkRaSnhidFk5WG1iWmlrWWFuU1dSSFE1eVZZUUp0YW9kMjUyc3ZudlBUbXloWkluay04aWFOZkNlZFJSZGJUSWxiY0E0d1R6QUQxa0VTOGNKLUU?oc=5",
+      "published_utc": "2026-12-09T23:04:01+00:00"
+    },
+    {
+      "source": "Tportal",
+      "title": "Je li Domovinski pokret spreman na političko samoubojstvo?",
+      "link": "https://www.tportal.hr/vijesti/clanak/je-li-domovinski-pokret-spreman-na-politicko-samoubojstvo-20261210",
+      "published_utc": "2026-12-09T23:04:00+00:00"
+    },
+    {
+      "source": "Tportal",
+      "title": "Ukrajina napala ruski grad, više mrtvih",
+      "link": "https://www.tportal.hr/vijesti/clanak/ukrajina-napala-ruski-grad-vise-mrtvih-20261210",
+      "published_utc": "2026-12-09T23:02:00+00:00"
+    },
+    {
+      "source": "Index.hr",
+      "title": "Umro je čovjek koji je stvorio najpoznatiji svjetski brend motornih pila",
+      "link": "https://www.index.hr/vijesti/clanak/umro-je-covjek-koji-je-stvorio-najpoznatiji-svjetski-brend-motornih-pila/2866795.aspx",
+      "published_utc": "2026-12-09T23:01:00+00:00"
+    },
+    {
+      "source": "Tportal",
+      "title": "Dnevni horoskop za 10.12.: Škorpionima prošlost kuca na vrata, Strijelci razmišljaju o poslovnoj promjeni",
+      "link": "https://www.tportal.hr/lifestyle/clanak/dnevni-horoskop-za-10-12-skorpionima-proslost-kuca-na-vrata-strijelci-razmisljaju-o-poslovnoj-promjeni-20261209",
+      "published_utc": "2026-12-09T23:00:00+00:00"
+    },
+    {
+      "source": "Google News HR",
+      "title": "US House approves Chinese car ban bill but fate is uncertain in Senate - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY1phZWQteXl1emliTS1sMVlxemJLVHlYclh3d0dXS2lrb1hFanBiN1JnODFyUTgxZnVZVjZUdU1hckJtc3d4Qk1BMmZmaEhkSVBZN2lvaU1wRFhaNl9wV3NOSlMtZUhja0xVOGtsWmMwci04OFQ5TnptMHcyb1MwQTRWM1ZiX2JLYlkzOUJFUHpFWTZ0UzVORW5qbGhOVnk1WTBibkNPQmI?oc=5",
+      "published_utc": "2026-12-09T22:52:18+00:00"
+    },
+    {
+      "source": "Index.hr",
+      "title": "Hrvatska olimpijka koja je progovorila o zlostavljanju: Bilo je zastrašivanja",
+      "link": "https://www.index.hr/vijesti/clanak/hrvatska-olimpijka-koja-je-progovorila-o-zlostavljanju-bilo-je-zastrasivanja/2866794.aspx",
+      "published_utc": "2026-12-09T22:41:00+00:00"
+    },
+    {
+      "source": "Google News HR",
+      "title": "On eve of coalition vote, hundreds protest Eisenkot’s emerging ‘government with terrorists’ - The Times of Israel",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNd2FwbU92SGxXWXRIUk50QWxGcHcybGhfZHhtMzloamk1TVE1M3NPNlRIc2lBMWUwMWQwcXd3QUtweVdmSGxud09icWpjdm9VekIyUWVRZXBTc2FNWHlZcnRMTndwdWQwcWFiaWRyZ0RWdEtXaWFQNG10N2NZLWcza24zeVVfdzA2aC03TTVzRFRHV1Y2SnNFMjhHOVBPcDZreE1WX0tvWUkwQTNvRkNsZUprekJwQnVUV3fSAb8BQVVfeXFMTkRidGM5QlFMbmZSTWlVcnd4eUJBZndVQVNuTjBIOENYZ2l3SFlqUU0ydFA1QzM4QWFvWFZkV21hQmhoRk9saC1rZVAwSGZzVW1fNDVybXhWX0NQaDlFb1ZjNFhfUjN3ZEd5Q21iUTl5Ri1VMGlQeTlCUjdvck5mMXJXSXZlUWdXOFFmU2dTQ0FXTzYxbEhLdk5aNGNOUmxfQjI3N0FmOHloZTl5YUxNV2gtRmR0RFJnbWhUNWVpRDQ?oc=5",
+      "published_utc": "2026-12-09T22:40:37+00:00"
+    },
+    {
+      "source": "Tportal",
+      "title": "Još nije izabran novi mandatar srpske vlade: Demantirano ime koje su objavili mediji",
+      "link": "https://www.tportal.hr/vijesti/clanak/jos-nije-izabran-novi-mandatar-srpske-vlade-demantirano-ime-koje-su-objavili-mediji-20261209",
+      "published_utc": "2026-12-09T22:39:00+00:00"
+    },
+    {
+      "source": "Index.hr",
+      "title": "Vučić svojoj bivšoj ministrici: Napusti izbornu utrku, ostavi ih same",
+      "link": "https://www.index.hr/vijesti/clanak/vucic-svojoj-bivsoj-ministrici-napusti-izbornu-utrku-ostavi-ih-same/2866793.aspx",
+      "published_utc": "2026-12-09T22:27:00+00:00"
+    },
+    {
+      "source": "Tportal",
+      "title": "Nakon prigovora Islamske zajednice ukinuta dozvola za crkvu u Mostaru, biskup ne odustaje",
+      "link": "https://www.tportal.hr/vijesti/clanak/nakon-prigovora-islamske-zajednice-ukinuta-dozvola-za-crkvu-u-mostaru-biskup-ne-odustaje-20261209",
+      "published_utc": "2026-12-09T22:24:00+00:00"
+    },
+    {
+      "source": "Tportal",
+      "title": "Niste još uspjeli nabaviti ulaznice za Jennifer Lopez? Sutra vam se pruža nova prilika",
+      "link": "https://www.tportal.hr/showtime/clanak/niste-jos-uspjeli-nabaviti-ulaznice-za-jennifer-lopez-sutra-vam-se-pruza-nova-prilika-foto-20261209",
+      "published_utc": "2026-12-09T22:21:00+00:00"
+    },
+    {
+      "source": "Google News HR",
+      "title": "Microsoft finally addresses years of complaints about Windows Search - Ars Technica",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNUlualZKV2MtTjM3UF8zRS16cFdxZXJteUNHLWphcGctMW1HY252Z0hpRHoxVFZsOUNpd2lZRXcwQ2o2R19PYVlfYVdWTGF5eXc1T0hUUjd5MlVsMXdIUVkxQnlucDJhck9vNV9BenR6RExJQWVEcDQ4MmNOT001SHRNTUFLUjZBX2lSRmRiSzBjQXNCSkpyblJsQkVsQ2RPdmVwdGEzS0dzUEFIcXc?oc=5",
+      "published_utc": "2026-12-09T22:18:23+00:00"
+    },
+    {
+      "source": "Index.hr",
+      "title": "Želi postati predsjednik Južnog Sudana. Kandidaturu bi platio kravama",
+      "link": "https://www.index.hr/vijesti/clanak/zeli-postati-predsjednik-juznog-sudana-kandidaturu-bi-platio-kravama/2866790.aspx",
+      "published_utc": "2026-12-09T22:14:00+00:00"
+    },
+    {
+      "source": "Tportal",
+      "title": "Šef vatrogasaca: 'Iz postaje smo vidjeli plamen. Imat ćemo posla do jutra'",
+      "link": "https://www.tportal.hr/vijesti/clanak/sef-vatrogasaca-iz-postaje-smo-vidjeli-plamen-imat-cemo-posla-do-jutra-foto-20261209",
+      "published_utc": "2026-12-09T22:13:00+00:00"
+    },
+    {
+      "source": "Tportal",
+      "title": "Upozorenje Vijeća: Korupcija otvara prostor kriminalnim mrežama, posebno su ugrožena dva područja",
+      "link": "https://www.tportal.hr/vijesti/clanak/upozorenje-vijeca-korupcija-otvara-prostor-kriminalnim-mrezama-posebno-su-ugrozena-dva-podrucja-20261209",
+      "published_utc": "2026-12-09T22:12:00+00:00"
+    },
+    {
+      "source": "Tportal",
+      "title": "Veliki odlazak iz 'Tajni prošlosti': Itir Esen oprostila se od lika Pelin, a dirljiva poruka kolege raznježila je obožavatelje",
+      "link": "https://www.tportal.hr/showtime/clanak/veliki-odlazak-iz-tajni-proslosti-itir-esen-oprostila-se-od-lika-pelin-a-dirljiva-poruka-kolege-raznjezila-je-obozavatelje-foto-20261209",
+      "published_utc": "2026-12-09T22:09:00+00:00"
+    },
+    {
+      "source": "Tportal",
+      "title": "Drama u Washingtonu: Senat odgodio glasanje, Americi prijeti nova blokada vlade",
+      "link": "https://www.tportal.hr/vijesti/clanak/drama-u-washingtonu-senat-odgodio-glasanje-americi-prijeti-nova-blokada-vlade-20261209",
+      "published_utc": "2026-12-09T22:07:00+00:00"
+    },
+    {
+      "source": "Tportal",
+      "title": "'Mama, uspio sam!' - ovoga puta stvarno: Gazde osvojile 'Asia Express', a sjećate li se odakle znate Niku Tokića Kartela?",
+      "link": "https://www.tportal.hr/showtime/clanak/mama-uspio-sam-ovoga-puta-stvarno-gazde-osvojile-asia-express-a-sjecate-li-se-odakle-znate-niku-tokica-kartela-foto-20261209",
+      "published_utc": "2026-12-09T22:07:00+00:00"
+    },
+    {
+      "source": "Index.hr",
+      "title": "Američki Fed podigao kamate. Trump bijesan: \"SMANJITE IH!\"",
+      "link": "https://www.index.hr/vijesti/clanak/americki-fed-podigao-kamate-trump-bijesan-smanjite-ih/2866789.aspx",
+      "published_utc": "2026-12-09T22:06:00+00:00"
+    },
+    {
+      "source": "Tportal",
+      "title": "Čudesna večer Nike Kovača u Ligi prvaka: Evo što se dogodilo u 95. minuti",
+      "link": "https://www.tportal.hr/sport/clanak/cudesna-vecer-nike-kovaca-u-ligi-prvaka-evo-sto-se-dogodilo-u-95-minuti-20261209",
+      "published_utc": "2026-12-09T22:03:00+00:00"
+    },
+    {
+      "source": "Google News HR",
+      "title": "Taylor Sheridan Drops Out of Congressional Hearing on Federal Film and TV Tax Credit - The Hollywood Reporter",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxON1JNT2l4NGhuUlVNZ0NwSDI1S1lFOGMwV2pnU2dCaWRSTGdERzRhMGNjT0R0V1dMNnFaU1R0c0dtVEZhMGJUY3RaQUw1UUczLVNSejB0eThBLWVpY3lXdjRVTTVMR1J1dnQwc2JSQU0xTTFVeEJFS0NTa2dDMkQwdnV4UXdQQ1pieFF4ZUo0S3R1bVlTZ0ZYTkFodUNVaVdvX05Vc3dpSlZFWXdaRVNMekxJNnltSUxQZElpeQ?oc=5",
+      "published_utc": "2026-12-09T22:02:16+00:00"
+    },
+    {
+      "source": "Google News HR",
+      "title": "Dune: Part Three review: The last film in the sci-fi trilogy is a 'shockingly bleak' but 'superficial' blockbuster ★★★☆☆ - BBC",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zbUJEWWE1RXllcEYyVjBueDJyUW54em8tZEQ1cWFPcGtqVDdIN3BIaHlYRlB3c3BWRWpyY0xFdFVaSU9rQ2xzNHBZcU1jVTJHa0dHNGw0S1o2eTVZanJrUVhRaEUtRHJVVVlHcGxkTm9KMFdEc1E?oc=5",
+      "published_utc": "2026-12-09T22:00:00+00:00"
+    },
+    {
+      "source": "Index.hr Sport",
+      "title": "VIDEO Kovač srušio Inter u zadnjoj sekundi, Ivanović zabio, golijada Reala i Arsenala",
+      "link": "https://www.index.hr/sport/clanak/od-2100-spektakl-lige-prvaka-arsenal-na-real-u-akciji-perisic-sucic-kovac/2866595.aspx",
+      "published_utc": "2026-12-09T21:58:00+00:00"
+    },
+    {
+      "source": "Index.hr",
+      "title": "Americi prijeti nova blokada vlade. Senat odgodio glasanje",
+      "link": "https://www.index.hr/vijesti/clanak/1-americi-prijeti-nova-blokada-vlade-senat-odgodio-glasanje/2866788.aspx",
+      "published_utc": "2026-12-09T21:57:00+00:00"
+    },
+    {
+      "source": "Google News HR",
+      "title": "Supreme Court grapples over how to resolve Ohio zoning case involving Orthodox Jewish prayer group - AP News",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSXZCVWoxZG0ySFZRN2ttZjdDWnlDd2dOR2ttSHk0OWlJcGhIUFhMWTRWNWlsV2VydjQ3Wl9xV2YtSHdJYU9CYUY0VE9oN1Etb3RtRkQzU0NyMlg0bmttUHN4ejhWQW9Ybll4QV9OX0ZyR215MTJyb0VtY25LZ053d2pGM3NsMXh6X3JkM2lWc3Y1OTRiQldjZVQ3anU?oc=5",
+      "published_utc": "2026-12-09T21:57:00+00:00"
+    },
+    {
+      "source": "N1 Hrvatska",
+      "title": "Pojačavate grijanje, a računi samo rastu? Ovih nekoliko pogrešaka vam izvlači toplinu i novac iz doma",
+      "link": "https://n1info.hr/magazin/lifestyle/najveci-gubici-topline-u-kuci-provjerite-zidove-i-tavan-09122026/",
+      "published_utc": "2026-12-09T21:51:26+00:00"
+    },
+    {
+      "source": "Index.hr",
+      "title": "Veliki propust u Microsoftovu softveru. Britanci: Životi ljudi bi mogli biti ugroženi",
+      "link": "https://www.index.hr/vijesti/clanak/veliki-propust-u-microsoftovu-softveru-britanci-zivoti-ljudi-bi-mogli-biti-ugrozeni/2866787.aspx",
+      "published_utc": "2026-12-09T21:47:00+00:00"
+    },
+    {
+      "source": "Google News HR",
+      "title": "An Ohio mother has been charged in the fatal shooting of 2 girls who fought with her daughter - AP News",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYU40d0w3a2psWEFTdi1uRUtZd2hETTM1QmQwY09zNXVSTmhJa2dqUGZTSl85RWZ6RkZnX2ZpZkJ4ZWVNcWFxODhUdi1hOXZDVE9RZ21KdGp3V1I5c19Qa3FnVkdaZnRoN1JtQ1UxaU9Qc3VFc1hVWHNiUXFNS2s2RWdlYm1HXy1Saks3c3BTSVM0REhRTGFXQjlFcUpGQQ?oc=5",
+      "published_utc": "2026-12-09T21:47:00+00:00"
+    },
+    {
+      "source": "Index.hr",
+      "title": "Volkswagen nudi radnicima 50.000 eura da što prije odu iz firme",
+      "link": "https://www.index.hr/vijesti/clanak/volkswagen-nudi-radnicima-50000-eura-da-sto-prije-odu-iz-firme/2866785.aspx",
+      "published_utc": "2026-12-09T21:45:00+00:00"
+    },
+    {
+      "source": "N1 Hrvatska",
+      "title": "Plenković: Nadamo se da će Crna Gora bolje čuti poruke koje ignorira godinama",
+      "link": "https://n1info.hr/vijesti/plenkovic-nadamo-se-da-ce-crna-gora-bolje-cuti-poruke-koje-ignorira-godinama/",
+      "published_utc": "2026-12-09T21:42:28+00:00"
+    },
+    {
+      "source": "Index.hr Sport",
+      "title": "Luka Leni Ukić (16) debitirao u Europi za Split. U 11 minuta zabio 11 poena",
+      "link": "https://www.index.hr/sport/clanak/luka-leni-ukic-16-debitirao-u-europi-za-split-u-11-minuta-zabio-11-poena/2866783.aspx",
+      "published_utc": "2026-12-09T21:40:00+00:00"
+    },
+    {
+      "source": "Index.hr",
+      "title": "Gradska skupština dala suglasnost za promjenu djelatnosti dvorane Lisinski",
+      "link": "https://www.index.hr/vijesti/clanak/gradska-skupstina-dala-suglasnost-za-promjenu-djelatnosti-dvorane-lisinski/2866782.aspx",
+      "published_utc": "2026-12-09T21:35:00+00:00"
+    },
+    {
+      "source": "Index.hr Sport",
+      "title": "Kaos u Rennesu uoči Dinama. Francuzi najavljuju veliku čistku",
+      "link": "https://www.index.hr/sport/clanak/kaos-u-rennesu-uoci-dinama-francuzi-najavljuju-veliku-cistku/2866781.aspx",
+      "published_utc": "2026-12-09T21:32:00+00:00"
+    },
+    {
+      "source": "N1 Hrvatska",
+      "title": "Analitičar o novom sukobu HDZ-a i DP-a: Puno je mučniji od ranijih. Penava je kao dječak iz basne koji viče \"Ide vuk!\"",
+      "link": "https://n1info.hr/vijesti/analiticar-o-novom-sukobu-hdz-a-i-dp-a-puno-je-mucniji-od-ranijih-penava-je-kao-djecak-iz-basne-koji-vice-ide-vuk/",
+      "published_utc": "2026-12-09T21:26:36+00:00"
+    },
+    {
+      "source": "Index.hr",
+      "title": "Plenković: Nadamo se da će Crna Gora bolje čuti poruke koje ignorira godinama",
+      "link": "https://www.index.hr/vijesti/clanak/plenkovic-nadamo-se-da-ce-crna-gora-bolje-cuti-poruke-koje-ignorira-godinama/2866778.aspx",
+      "published_utc": "2026-12-09T21:23:00+00:00"
+    },
+    {
+      "source": "Index.hr",
+      "title": "Šef zagrebačkih vatrogasaca: Posla će biti do jutra, oštećeni su i automobili",
+      "link": "https://www.index.hr/vijesti/clanak/sef-zagrebackih-vatrogasaca-posla-ce-biti-do-jutra-osteceni-su-i-automobili/2866779.aspx",
+      "published_utc": "2026-12-09T21:21:00+00:00"
+    },
+    {
+      "source": "Index.hr Sport",
+      "title": "Trener Rennesa analizirao Dinamo. Posebno je upozorio na jednog igrača",
+      "link": "https://www.index.hr/sport/clanak/trener-rennesa-analizirao-dinamo-posebno-je-upozorio-na-jednog-igraca/2866777.aspx",
+      "published_utc": "2026-12-09T21:14:00+00:00"
+    },
+    {
+      "source": "Index.hr",
+      "title": "60 ukrajinskih vojnika umrlo od trovanja",
+      "link": "https://www.index.hr/vijesti/clanak/60-ukrajinskih-vojnika-umro-od-trovanja/2866776.aspx",
+      "published_utc": "2026-12-09T21:12:00+00:00"
+    },
+    {
+      "source": "N1 Hrvatska",
+      "title": "Crna Gora u utrci s vremenom: Osim Hrvatske, još im jedna važna zemlja ne daje zeleno svjetlo",
+      "link": "https://n1info.hr/regija/crna-gora-u-utrci-s-vremenom-osim-hrvatske-jos-im-jedna-vazna-zemlja-ne-daje-zeleno-svjetlo/",
+      "published_utc": "2026-12-09T21:08:35+00:00"
+    },
+    {
+      "source": "Index.hr",
+      "title": "Umrla jedna od posljednjih žena koje su preživjele Auschwitz",
+      "link": "https://www.index.hr/vijesti/clanak/umrla-jedna-od-posljednjih-zena-koje-su-prezivjele-auschwitz/2866772.aspx",
+      "published_utc": "2026-12-09T21:04:00+00:00"
+    },
+    {
+      "source": "N1 Hrvatska",
+      "title": "Osmero poginulih u ukrajinskom napadu na ruski Taganrog",
+      "link": "https://n1info.hr/svijet/osmero-poginulih-u-ukrajinskom-napadu-na-ruski-taganrog/",
+      "published_utc": "2026-12-09T21:03:52+00:00"
+    },
+    {
+      "source": "Index.hr",
+      "title": "VIDEO Velik požar u Zagrebu. Poznato što je izgorjelo, oglasio se šef vatrogasaca",
+      "link": "https://www.index.hr/vijesti/clanak/foto-i-video-velik-pozar-u-zagrebu-gusti-crni-dim-nad-gradom/2866740.aspx",
+      "published_utc": "2026-12-09T21:02:50+00:00"
+    },
+    {
+      "source": "Google News HR",
+      "title": "Supreme Court Justices Appear Skeptical of Trump’s Third-Country Deportation Process - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPU0FxN0lVMjV3V0pTdGJqb1Q5WWtvelJkQTZsLUk3M0VYYjZwN3lJejdWekF2LWhGaFVSTlZrSEktdFNTU00ybm9PanktQnItRUExNlZIdHd5TXB6RDZNclpsSndsdlVoUWgzU3MybXV2eXl6QjJmd0RaeHBEWjhkbmZ5YmMzdThQd1RJUHFsdWplU0I4UGo0?oc=5",
+      "published_utc": "2026-12-09T21:00:08+00:00"
+    },
+    {
+      "source": "Google News HR",
+      "title": "100 Biggest NBC Stars as Company Celebrates Anniversary - Variety",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwSUoyenNuR1FpN0NCRUJwQm9LYzRkNkE3bzc5MlJnVy1uQjU5ZV9rOVJMNGFkNzVlYWNLMnRNSE5mUFdEZ2ZtVXZxMkxPNlN5c1dNdUE3aGFnUXhhVHF0VWd4cktBZDM1c1MyMg?oc=5",
+      "published_utc": "2026-12-09T21:00:00+00:00"
+    },
+    {
+      "source": "Index.hr",
+      "title": "Austrija produljuje obvezni vojni rok sa šest na devet mjeseci",
+      "link": "https://www.index.hr/vijesti/clanak/austrija-produljuje-obvezni-vojni-rok-sa-sest-na-devet-mjeseci/2866770.aspx",
+      "published_utc": "2026-12-09T20:56:00+00:00"
+    },
+    {
+      "source": "Google News HR",
+      "title": "Cesar Chavez Is Newly Accused of Sexual Misconduct Involving Young Girls - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQd2wzZldHc0llbFRhNGFIOURGQTdaU0prWU5IVzhsQnVnWGtFdmZCeUJqaWJjX0pJZ19tSEFSWnI0UHRYSldYeHgtT1p6MXlUUloxNHZyU0pxZE5iX0c2ZzN3dDNXTWJQZGNMajFzMDZEeGpXMGI0cFo5RHh6Y044WWZabl9wZUYzV0E?oc=5",
+      "published_utc": "2026-12-09T20:55:48+00:00"
+    },
+    {
+      "source": "Index.hr",
+      "title": "Zbog požara obustavljen željeznički promet između dva kolodvora u Zagrebu",
+      "link": "https://www.index.hr/vijesti/clanak/zbog-pozara-obustavljen-zeljeznicki-promet-izmedju-dva-kolodvora-u-zagrebu/2866773.aspx",
+      "published_utc": "2026-12-09T20:55:00+00:00"
+    },
+    {
+      "source": "N1 Hrvatska",
+      "title": "Izdana dozvola za emitiranje televizije N1 Slovenija",
+      "link": "https://n1info.hr/vijesti/izdana-dozvola-za-emitiranje-televizije-n1-slovenija/",
+      "published_utc": "2026-12-09T20:53:02+00:00"
+    },
+    {
+      "source": "Index.hr",
+      "title": "FOTO I VIDEO Blizu velikog požara u Zagrebu je i prvo sjedište HDZ-a. Nije izgorjelo",
+      "link": "https://www.index.hr/vijesti/clanak/foto-i-video-blizu-velikog-pozara-u-zagrebu-je-i-prvo-sjediste-hdza-nije-izgorjelo/2866771.aspx",
+      "published_utc": "2026-12-09T20:53:00+00:00"
+    },
+    {
+      "source": "Index.hr Sport",
+      "title": "VIDEO Franjo Ivanović zabio u Ligi prvaka",
+      "link": "https://www.index.hr/sport/clanak/video-franjo-ivanovic-zabio-u-ligi-prvaka/2866768.aspx",
+      "published_utc": "2026-12-09T20:46:00+00:00"
+    },
+    {
+      "source": "Index.hr",
+      "title": "EU razmatra uskraćivanje novca zemljama koje odbijaju povratak migranata",
+      "link": "https://www.index.hr/vijesti/clanak/eu-razmatra-uskracivanje-novca-zemljama-koje-odbijaju-povratak-migranata/2866763.aspx",
+      "published_utc": "2026-12-09T20:45:00+00:00"
+    },
+    {
+      "source": "Google News HR",
+      "title": "Brock: Seahawks’ blowout win comes with underrated help as grueling stretch starts - Seattle Sports",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYlpGYWFzcXBzTk5BbzVBUmJmQl9JMlZxSTBCVXNrdS04VDJoUzdUbDhBMFdjQ3FESHJENlpTQXlROVpaRm9SWXRzZUFJcW1Kem5YQ1N5a3lfX0VwbU5GTU5JcWNTSUNZQ2wtT1BEWElmLTl6eDVSakRXeGpJTEljbjVLUVhXdmFXQ1FJUHNfazFhYkVkdlh2aWFRalc3emUwck1seDkwX2cyY3B3VXdzSFV6NA?oc=5",
+      "published_utc": "2026-12-09T20:36:42+00:00"
+    },
+    {
+      "source": "Index.hr",
+      "title": "Le Pen: Odustala sam od učenja engleskog",
+      "link": "https://www.index.hr/vijesti/clanak/le-pen-odustala-sam-od-ucenja-engleskog/2866764.aspx",
+      "published_utc": "2026-12-09T20:36:00+00:00"
+    },
+    {
+      "source": "Index.hr",
+      "title": "Rubio nije isključio kandidaturu za predsjednika SAD-a 2028.",
+      "link": "https://www.index.hr/vijesti/clanak/rubio-nije-iskljucio-kandidaturu-za-predsjednika-sada-2028/2866760.aspx",
+      "published_utc": "2026-12-09T20:32:00+00:00"
+    },
+    {
+      "source": "Index.hr Sport",
+      "title": "Mbappe je na centru krenuo u trk. Pogledajte kako je uništio braniča Arsenala",
+      "link": "https://www.index.hr/sport/clanak/mbappe-je-na-centru-krenuo-u-trk-pogledajte-kako-je-unistio-branica-arsenala/2866762.aspx",
+      "published_utc": "2026-12-09T20:28:00+00:00"
+    },
+    {
+      "source": "Index.hr",
+      "title": "Spor oko gradnje crkve u Mostaru. Biskup: Nećemo odustati",
+      "link": "https://www.index.hr/vijesti/clanak/spor-oko-gradnje-crkve-u-mostaru-biskup-necemo-odustati/2866759.aspx",
+      "published_utc": "2026-12-09T20:27:00+00:00"
+    },
+    {
+      "source": "Index.hr Sport",
+      "title": "Hrvatski ženski klub istupio iz regionalne lige",
+      "link": "https://www.index.hr/sport/clanak/zkk-sibenik-istupio-iz-regionalne-lige-dobio-trogodisnju-zabranu-nastupa/2866758.aspx",
+      "published_utc": "2026-12-09T20:26:00+00:00"
+    },
+    {
+      "source": "Google News HR",
+      "title": "Pelosi Departs Seeing ‘Darkness’ of Trump and Hope in a New Congress - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPa0dmTDE4VkZTZ0RURUhpM3BFSjN5SlpwcnR3bFdTb2ZyZlFpdWdWNktfcnlKX1I1cWVyMVNVSGJCWWpKUzd2Rm9uX0szU0ZkaDhOQ2RHQy1RV1ItWlplSXI2TlZPaGVKTkJ0S21fenhpNWwxOXdyTFdCZXNRUU82TXNBa040NDRnM3ZQeTl0QldkZw?oc=5",
+      "published_utc": "2026-12-09T20:25:02+00:00"
+    },
+    {
+      "source": "Index.hr",
+      "title": "Kina pogubila bivšeg lokalnog dužnosnika zbog korupcije",
+      "link": "https://www.index.hr/vijesti/clanak/kina-pogubila-bivseg-lokalnog-duznosnika-zbog-korupcije/2866757.aspx",
+      "published_utc": "2026-12-09T20:21:00+00:00"
+    },
+    {
+      "source": "N1 Hrvatska",
+      "title": "Umjetnost štednje iz 1904. ponovno osvaja svijet: Evo kako u četiri koraka preuzeti potpunu kontrolu nad kućnim budžetom",
+      "link": "https://n1info.hr/magazin/lifestyle/kakeibo-metoda-cetiri-pitanja-za-kontrolu-troskova-09122026/",
+      "published_utc": "2026-12-09T20:16:28+00:00"
+    },
+    {
+      "source": "Index.hr Sport",
+      "title": "Poznate sve protivnice i raspored hrvatskih rukometašica u drugom krugu Eura",
+      "link": "https://www.index.hr/sport/clanak/poznate-sve-protivnice-i-raspored-hrvatskih-rukometasica-u-drugom-krugu-eura/2866756.aspx",
+      "published_utc": "2026-12-09T20:14:00+00:00"
+    },
+    {
+      "source": "Index.hr",
+      "title": "Na plaži u Poljskoj pronađeni dijelovi letjelice, sumnja se na dron",
+      "link": "https://www.index.hr/vijesti/clanak/na-plazi-u-poljskoj-pronadjeni-dijelovi-letjelice-sumnja-se-na-dron/2866753.aspx",
+      "published_utc": "2026-12-09T20:06:00+00:00"
+    },
+    {
+      "source": "Index.hr",
+      "title": "Američki Fed podigao kamatne stope",
+      "link": "https://www.index.hr/vijesti/clanak/americki-fed-podigao-kamatne-stope/2866747.aspx",
+      "published_utc": "2026-12-09T20:05:00+00:00"
+    },
+    {
+      "source": "Index.hr",
+      "title": "Profesor s FPZG-a: Vuk se može pretvoriti u lisicu, a s lisicama se nikad ne zna",
+      "link": "https://www.index.hr/vijesti/clanak/profesor-s-fpzga-vuk-se-moze-pretvoriti-u-lisicu-a-s-lisicama-se-nikad-ne-zna/2866746.aspx",
+      "published_utc": "2026-12-09T20:00:00+00:00"
+    },
+    {
+      "source": "Google News HR",
+      "title": "YouTube now shows different thumbnails to different people - The Verge",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbkFZclZreFJkOWJNWFB2dGZ2RnZTdXVXZU8xZ3dIUWhyM3V3NUlWbGp5TUNocjRuZkUybE55Ymt2X0hLem9QbVc0cXFad0EyRnZxdFlyX2VUSFBSVXAxLWI1X0ROazRmcTVpYmM0QXNlaGtGa1BlUjR5b3FvODJzbUZUMFM3dw?oc=5",
+      "published_utc": "2026-12-09T19:47:51+00:00"
+    },
+    {
+      "source": "Index.hr Sport",
+      "title": "Tko ih je pustio u Ligu prvaka?",
+      "link": "https://www.index.hr/sport/clanak/uljez-u-ligi-prvaka/2866743.aspx",
+      "published_utc": "2026-12-09T19:47:00+00:00"
+    },
+    {
+      "source": "Google News HR",
+      "title": "Kash Patel visited Russia this week - NBC News",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYUxpenJrbmhYZWV1djc0TkkxeWluTnRGTU80a2U2ckJjd1N4WElGMkpQc2hjMnZJSVBWeWRBRDRlS3JPZmJvUVhGUFNZbDVmQ2tJNWx6M1ZyUF9rS096Mng3SEs5UDczaTJtNm4xZTJsYjVSUzRsZkRLNWdmWVZNdVNzbmFuSlRkSHlxMnVOUHpTNmItc0xISw?oc=5",
+      "published_utc": "2026-12-09T19:45:45+00:00"
+    },
+    {
+      "source": "Index.hr Sport",
+      "title": "Hrvatska futsal reprezentacija utrpala osam komada. Gazi prema Svjetskom prvenstvu",
+      "link": "https://www.index.hr/sport/clanak/hrvatska-futsal-reprezentacija-gazi-prema-svjetskom-prvenstvu/2866742.aspx",
+      "published_utc": "2026-12-09T19:44:00+00:00"
+    },
+    {
+      "source": "Index.hr Sport",
+      "title": "Formula 1 još nema konačan rasplet sezone. U petak se odlučuje o milijunima",
+      "link": "https://www.index.hr/sport/clanak/formula-1-jos-nema-konacan-rasplet-sezone-u-petak-se-odlucuje-o-milijunima/2866739.aspx",
+      "published_utc": "2026-12-09T19:42:00+00:00"
+    },
+    {
+      "source": "Index.hr Sport",
+      "title": "Teško razočaranje u Ligi prvaka. Slovan se nastavlja sramotiti",
+      "link": "https://www.index.hr/sport/clanak/od-1845-baturina-u-utakmici-koja-ce-gorjeti/2866587.aspx",
+      "published_utc": "2026-12-09T19:41:00+00:00"
+    },
+    {
+      "source": "N1 Hrvatska",
+      "title": "VIDEO / Izbio veliki požar u Zagrebu, vatrogasci na terenu: \"Gore napušteni objekti\"",
+      "link": "https://n1info.hr/vijesti/izbio-pozar-u-zagrebu-vatrogasci-na-terenu/",
+      "published_utc": "2026-12-09T19:34:07+00:00"
+    },
+    {
+      "source": "Index.hr",
+      "title": "Italija će izgraditi prvu nastambu za ljude na Mjesecu",
+      "link": "https://www.index.hr/vijesti/clanak/italija-ce-izgraditi-prvu-nastambu-za-ljude-na-mjesecu/2866741.aspx",
+      "published_utc": "2026-12-09T19:33:00+00:00"
+    },
+    {
+      "source": "Index.hr",
+      "title": "Aleksandar Musić: Merz govori da je sve u redu, ali vidi se da je u panici",
+      "link": "https://www.index.hr/vijesti/clanak/aleksandar-music-po-merzovom-govoru-tijela-i-glasu-vidi-se-da-je-u-panici/2866734.aspx",
+      "published_utc": "2026-12-09T19:31:00+00:00"
+    },
+    {
+      "source": "N1 Hrvatska",
+      "title": "Kapa vam uništi frizuru čim je skinete? Pogrešku vjerojatno radite još prije izlaska iz kuće",
+      "link": "https://n1info.hr/magazin/lifestyle/kako-sprijeciti-da-zimska-kapa-unisti-frizuru/",
+      "published_utc": "2026-12-09T19:25:02+00:00"
+    },
+    {
+      "source": "Index.hr Sport",
+      "title": "Kultni hrvatski trener  preuzeo 31. klub u karijeri",
+      "link": "https://www.index.hr/sport/clanak/kultni-davor-mladina-preuzeo-31-klub-u-karijeri/2866736.aspx",
+      "published_utc": "2026-12-09T19:23:00+00:00"
+    },
+    {
+      "source": "N1 Hrvatska",
+      "title": "Mještanin Mičevca za N1 opisao požar zakopanog otpada: \"Kazne su im očito isplative\"",
+      "link": "https://n1info.hr/vijesti/micevec-pod-dimom-mjestani-upozoravaju-na-otpad-i-kamione/",
+      "published_utc": "2026-12-09T19:17:18+00:00"
+    },
+    {
+      "source": "Index.hr",
+      "title": "Starlink se povukao iz BiH, ministar traži rješenje",
+      "link": "https://www.index.hr/vijesti/clanak/starlink-se-povukao-iz-bih-ministar-trazi-rjesenje/2866735.aspx",
+      "published_utc": "2026-12-09T19:17:00+00:00"
+    },
+    {
+      "source": "Index.hr",
+      "title": "VIDEO U Litvi zaustavili kamion sa 120 migranata. Vozio ga Srbin",
+      "link": "https://www.index.hr/vijesti/clanak/video-u-litvi-zaustavili-kamion-sa-120-migranata-vozio-ga-srbin/2866726.aspx",
+      "published_utc": "2026-12-09T19:14:00+00:00"
+    },
+    {
+      "source": "Index.hr Sport",
+      "title": "VIDEO Stenjanje iz 18+ filma prekinulo konferenciju Furyja i Joshue",
+      "link": "https://www.index.hr/sport/clanak/video-glasno-stenjanje-prekinulo-konferenciju-furyja-i-joshue/2866732.aspx",
+      "published_utc": "2026-12-09T19:14:00+00:00"
+    },
+    {
+      "source": "Index.hr",
+      "title": "Poduzetnik koji je podmićivao HDZ-ovce pijan vozio Mercedes i vrijeđao policajce",
+      "link": "https://www.index.hr/vijesti/clanak/poduzetnik-koji-je-podmicivao-hdzove-pijan-vozio-mercedes-i-vrijedjao-policajce/2866728.aspx",
+      "published_utc": "2026-12-09T19:08:00+00:00"
+    },
+    {
+      "source": "Index.hr Sport",
+      "title": "Hajduk dobiva kamp. Platit će ga navijači",
+      "link": "https://www.index.hr/sport/clanak/hajduk-je-korak-blize-kampu-sto-se-sada-ceka-i-kada-moze-poceti-gradnja/2866604.aspx",
+      "published_utc": "2026-12-09T19:03:00+00:00"
+    },
+    {
+      "source": "N1 Hrvatska",
+      "title": "Milatović oštro: \"Zar će nas europskim vrijednostima učiti oni koji na javnom servisu emitiraju Thompsona?\"",
+      "link": "https://n1info.hr/regija/milatovic-napao-hrvatsku-ne-treba-popustiti-ni-milimetra-09122026/",
+      "published_utc": "2026-12-09T18:42:09+00:00"
+    },
+    {
+      "source": "N1 Hrvatska",
+      "title": "Provjerite kućne ljekarne: Povlači se jedna serija popularnih oralnih kapi",
+      "link": "https://n1info.hr/vijesti/povlacenje-lijeka-opozvana-serija-kapi-iberohexa-09122026/",
+      "published_utc": "2026-12-09T18:29:23+00:00"
+    },
+    {
+      "source": "Index.hr Sport",
+      "title": "Šego: Fali nam Livaja",
+      "link": "https://www.index.hr/sport/clanak/sego-fali-nam-livaja/2866714.aspx",
+      "published_utc": "2026-12-09T18:27:00+00:00"
+    },
+    {
+      "source": "N1 Hrvatska",
+      "title": "Zelenski oštro o Washingtonu: \"SAD ne želi da pobijedimo u ratu, smatraju da bi to bila eskalacija\"",
+      "link": "https://n1info.hr/svijet/zelenski-sad-ne-zeli-da-ukrajina-pobijedi-u-ratu-09122026/",
+      "published_utc": "2026-12-09T18:22:35+00:00"
+    },
+    {
+      "source": "N1 Hrvatska",
+      "title": "Rusi tvrde da su zauzeli Orehov: \"Naše snage nalaze se samo 2 kilometra od Zaporožja\"",
+      "link": "https://n1info.hr/svijet/rusi-tvrde-da-su-zauzeli-orehov-nase-snage-nalaze-se-samo-2-kilometra-od-zaporozja/",
+      "published_utc": "2026-12-09T18:12:40+00:00"
+    },
+    {
+      "source": "Index.hr Sport",
+      "title": "Beljo zaludio Engleze. Četiri kluba zbog njega stižu u Francusku",
+      "link": "https://www.index.hr/sport/clanak/englezi-cetiri-premierligasa-zbog-belje-stizu-na-dinamovu-utakmicu-u-francuskoj/2866704.aspx",
+      "published_utc": "2026-12-09T18:11:00+00:00"
+    },
+    {
+      "source": "Index.hr Sport",
+      "title": "Jedan gol i nula asistencija Vlašića ove sezone. Torino mu produžio ugovor",
+      "link": "https://www.index.hr/sport/clanak/vlasic-ima-najgoru-sezonu-u-torinu-klub-mu-je-produljio-ugovor/2866701.aspx",
+      "published_utc": "2026-12-09T18:05:00+00:00"
+    },
+    {
+      "source": "N1 Hrvatska",
+      "title": "Ljudi vježbaju do smrti: Kada je briga o zdravlju postala opasna opsesija?",
+      "link": "https://n1info.hr/zdravlje/pretjerano-vjezbanje-rabdomioliza-opasnost-fitness/",
+      "published_utc": "2026-12-09T17:45:43+00:00"
+    },
+    {
+      "source": "Index.hr Sport",
+      "title": "VIDEO Rooney se vratio iz džungle i saznao da je United 19. Ovo je reakcija",
+      "link": "https://www.index.hr/sport/clanak/video-rooney-je-bio-u-dzungli-ovo-je-reakcija-kad-je-saznao-sto-se-dogadja-u-unitedu/2866683.aspx",
+      "published_utc": "2026-12-09T17:38:00+00:00"
+    },
+    {
+      "source": "Index.hr Sport",
+      "title": "Garcia: Ne očekujem nijednu praznu sjedalicu na Poljudu",
+      "link": "https://www.index.hr/sport/clanak/od-1815-garcia-i-sego-najavljuju-kljucnu-utakmicu-protiv-nordsjaellanda/2866674.aspx",
+      "published_utc": "2026-12-09T17:34:00+00:00"
+    },
+    {
+      "source": "Index.hr Sport",
+      "title": "Torcida prikuplja božićne paketiće za djecu uoči europske utakmice Hajduka",
+      "link": "https://www.index.hr/sport/clanak/torcida-najavila-dvije-humanitarne-akcije-uoci-europske-utakmice-hajduka/2866679.aspx",
+      "published_utc": "2026-12-09T17:16:00+00:00"
+    },
+    {
+      "source": "N1 Hrvatska",
+      "title": "\"Osvetnička haljina\" princeze Diane prodana u New Yorku za 5,8 milijuna dolara",
+      "link": "https://n1info.hr/magazin/lifestyle/osvetnicka-haljina-princeze-diane-prodana-u-new-yorku-za-58-milijuna-dolara/",
+      "published_utc": "2026-12-09T17:11:00+00:00"
+    },
+    {
+      "source": "Index.hr Sport",
+      "title": "UEFA se naklonila Oršiću: Pojačajte zvuk",
+      "link": "https://www.index.hr/sport/clanak/uefa-se-naklonila-orsicu-pojacajte-zvuk/2866677.aspx",
+      "published_utc": "2026-12-09T17:09:00+00:00"
+    },
+    {
+      "source": "N1 Hrvatska",
+      "title": "Arhitekt oštro o Poljudu: \"Split ga nije održavao 50 godina, a na Hajdukovoj sisi mnogi žive\"",
+      "link": "https://n1info.hr/vijesti/obnova-poljuda-arhitekt-rosin-o-vaznosti-ocuvanja-stadiona/",
+      "published_utc": "2026-12-09T16:57:32+00:00"
+    },
+    {
+      "source": "Index.hr Sport",
+      "title": "Henry: Rodri, znamo sve o tebi. Ali pričaj mi o Olmu",
+      "link": "https://www.index.hr/sport/clanak/henry-rodri-znamo-sve-o-tebi-ali-pricaj-mi-o-olmu/2866669.aspx",
+      "published_utc": "2026-12-09T16:56:00+00:00"
+    },
+    {
+      "source": "N1 Hrvatska",
+      "title": "Nick Cave zbog ogromnog interesa dodao i treći koncert u Šibeniku",
+      "link": "https://n1info.hr/magazin/showbiz/nick-cave-zbog-ogromnog-interesa-dodao-i-treci-koncert-u-sibeniku/",
+      "published_utc": "2026-12-09T16:52:22+00:00"
+    },
+    {
+      "source": "Index.hr Sport",
+      "title": "FIFA mjesecima ne isplaćuje novac navijačima za preprodane ulaznice",
+      "link": "https://www.index.hr/sport/clanak/fifa-mjesecima-ne-isplacuje-novac-navijacima-za-preprodane-ulaznice/2866672.aspx",
+      "published_utc": "2026-12-09T16:52:00+00:00"
+    },
+    {
+      "source": "Google News HR",
+      "title": "Nicky Hilton’s Nanny Ordered the $55 Lobster Salad. Etiquette Experts Are Split on Who Was Rude - TODAY.com",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMnhUaVY3ZzI3d3NJR2NWcVZlUkhoc21scWxRWXBhM0JzdEJNekxWM21EczhDYjc2bF9SWTdOOE8tX2RHamJxTVNQbnluVVVmRzNGeHI0MWd4TEU1QWNfcEZyb2Q3Q0pRT1Q4RDBtZG9KWDgySE1CVDkyemdwRFZyT2FsQUpqWENqTENCTVRPV3Q?oc=5",
+      "published_utc": "2026-12-09T16:51:55+00:00"
+    },
+    {
+      "source": "Index.hr Sport",
+      "title": "Gazzetta: Tudor u sjeni čeka priliku za novi posao",
+      "link": "https://www.index.hr/sport/clanak/gazzetta-tudor-u-sjeni-ceka-priliku-za-novi-posao/2866660.aspx",
+      "published_utc": "2026-12-09T16:36:00+00:00"
+    },
+    {
+      "source": "Index.hr Sport",
+      "title": "Derbi neporaženih u Zagrebu",
+      "link": "https://www.index.hr/sport/clanak/derbi-neporazenih-u-zagrebu/2866662.aspx",
+      "published_utc": "2026-12-09T16:35:00+00:00"
+    },
+    {
+      "source": "N1 Hrvatska",
+      "title": "VIDEO / HDZ: \"Tomaševiću više ne smrdi Jakuševec. Valjda mu miriše otkad je gradonačelnik\"",
+      "link": "https://n1info.hr/vijesti/hdz-tomasevicu-vise-ne-smrdi-jakusevec-valjda-mu-mirise-otkad-je-gradonacelnik/",
+      "published_utc": "2026-12-09T16:27:54+00:00"
+    },
+    {
+      "source": "Index.hr Sport",
+      "title": "Posavec nakon poraza od Nizozemske: Nadam se da ćemo se vratiti našoj igri",
+      "link": "https://www.index.hr/sport/clanak/posavec-nakon-poraza-od-nizozemske-nadam-se-da-cemo-se-vratiti-nasoj-igri/2866649.aspx",
+      "published_utc": "2026-12-09T16:15:00+00:00"
+    },
+    {
+      "source": "Index.hr Sport",
+      "title": "Dinamo ga je prodao za 14.5 milijuna eura. S 29 godina ponovno je bez kluba",
+      "link": "https://www.index.hr/sport/clanak/dinamo-ga-je-prodao-za-145-milijuna-eura-s-29-godina-ponovno-je-bez-kluba/2866648.aspx",
+      "published_utc": "2026-12-09T16:09:00+00:00"
+    },
+    {
+      "source": "N1 Hrvatska",
+      "title": "Srbijansko tužiteljstvo traži poništenje Vučićeve odluke o pomilovanju",
+      "link": "https://n1info.hr/regija/srbijansko-tuziteljstvo-osporava-vuciceva-pomilovanja/",
+      "published_utc": "2026-12-09T16:08:54+00:00"
+    },
+    {
+      "source": "N1 Hrvatska",
+      "title": "Od četvrtka tramvaj vozi produženom prugom na Sarajevskoj, uvodi se i noćna linija",
+      "link": "https://n1info.hr/vijesti/od-cetvrtka-tramvaj-vozi-produzenom-prugom-na-sarajevskoj-uvodi-se-i-nocna-linija/",
+      "published_utc": "2026-12-09T16:02:03+00:00"
+    },
+    {
+      "source": "Index.hr Sport",
+      "title": "Što će biti s Unitedovim novim stadionom ako klub ispadne iz Premier lige?",
+      "link": "https://www.index.hr/sport/clanak/sto-ce-biti-s-unitedovim-stadionom-ako-klub-ispadne-iz-premier-lige/2866643.aspx",
+      "published_utc": "2026-12-09T16:02:00+00:00"
+    },
+    {
+      "source": "N1 Hrvatska",
+      "title": "Uhićena žena (37) osumnjičena za lažnu dojavu o bombi na zagrebačkom aerodromu",
+      "link": "https://n1info.hr/vijesti/zena-37-uhicena-zbog-lazne-dojave-o-bombi-u-zagrebu/",
+      "published_utc": "2026-12-09T15:50:44+00:00"
+    },
+    {
+      "source": "N1 Hrvatska",
+      "title": "Američko veleposlanstvo Dodiku: To što radite napad je na integritet SAD",
+      "link": "https://n1info.hr/regija/americko-veleposlanstvo-dodiku-to-sto-radite-napad-je-na-integritet-sad-09122026/",
+      "published_utc": "2026-12-09T15:50:14+00:00"
+    },
+    {
+      "source": "Google News HR",
+      "title": "MLB players united against salary cap, but lockout threatens to test union solidarity - CBS Sports",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVGwyY0NoUHVMdDM5NElnbFpKc3h5WU9aVVo3V0RDSWU0SkdOdHdhOUFKMW5jSGQwQnk3WmZNMXpSam1rQ0RyQkRicjMtTXRMTlY3ekExckhBek0tMk11bkhYYjhtd3NCTk9YRS1wM0MyWVpvLTZiVFdtbkNOb2hHenF0N0xQc3ltRGloelVQdXZ5ZFJa?oc=5",
+      "published_utc": "2026-12-09T15:30:19+00:00"
+    },
+    {
+      "source": "N1 Hrvatska",
+      "title": "Kaznena prijava 19-godišnjaku: U iskopane rupe zatrpavao građevinski i komunalni otpad te oštetio plinovod",
+      "link": "https://n1info.hr/vijesti/ilegalno-prikupljao-i-zatrpavao-kod-micevca-pa-ostetio-plinovod-09122026/",
+      "published_utc": "2026-12-09T15:21:49+00:00"
+    },
+    {
+      "source": "N1 Hrvatska",
+      "title": "Turudić: Državno odvjetništvo je zaprimilo nalaz obdukcije u slučaju Jankomir",
+      "link": "https://n1info.hr/vijesti/turudic-dorh-je-zaprimio-nalaz-obdukcije-u-slucaju-jankomir-09122026/",
+      "published_utc": "2026-12-09T15:13:54+00:00"
+    },
+    {
+      "source": "N1 Hrvatska",
+      "title": "\"Izraelska vlada pod Eisenkotovim vodstvom pridružila bi se američkom napadu na Iran\"",
+      "link": "https://n1info.hr/svijet/izraelska-vlada-podrzava-americki-napad-na-iran/",
+      "published_utc": "2026-12-09T14:59:03+00:00"
+    },
+    {
+      "source": "N1 Hrvatska",
+      "title": "Vjerovao da se nikad neće razboljeti: Mladića ubio proizvod koji je uzimao zbog zdravlja",
+      "link": "https://n1info.hr/zdravlje/mladic-smrt-kostice-marelice/",
+      "published_utc": "2026-12-09T14:58:09+00:00"
+    },
+    {
+      "source": "N1 Hrvatska",
+      "title": "Mišić usporedio Zagreb i Gospić: \"Ovdje se problemi ne guraju pod tepih, Tomašević će podnijeti izvješće\"",
+      "link": "https://n1info.hr/vijesti/tomasevic-ima-90-dana-za-izvjesce-o-mrlji-na-savi-09122026/",
+      "published_utc": "2026-12-09T14:41:22+00:00"
+    },
+    {
+      "source": "Google News HR",
+      "title": "Tommy DeVito, Patriots look to channel 'Rocky' as home underdogs against Vikings - NFL.com",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdXpCNnU3YVI4S0xDNHFnTzBBc2lyNG1UN1NPMGcyQnVKdDZaa29iVld5d1pzRUNfbjdDNXB2eG9YSWN6MWNkVjFSd2xkamczUG5DV0t1WHpXbjZvY2l6cUt4WVNlTE1ibXdBU0RfMVd1d3NwWnh0ZldOMDd6azlmR0RKenctdlFKdVI2aThCU081b2M?oc=5",
+      "published_utc": "2026-12-09T14:30:52+00:00"
+    },
+    {
+      "source": "N1 Hrvatska",
+      "title": "Slučaj ubojstva obitelji Zec: Oko čega se točno spore hrvatska ljevica i desnica?",
+      "link": "https://n1info.hr/vijesti/ubojstvo-obitelji-zec-kronologija-politicki-sukob-spomen-park/",
+      "published_utc": "2026-12-09T14:01:03+00:00"
+    },
+    {
+      "source": "N1 Hrvatska",
+      "title": "Algoritmi sve više upravljaju radnicima u Hrvatskoj, a mnogi toga nisu ni svjesni",
+      "link": "https://n1info.hr/video/n1-studio-uzivo/marina-kasunic-peric-n1-studio-uzivo-9-12-2026/",
+      "published_utc": "2026-12-09T13:58:18+00:00"
+    },
     {
       "source": "N1 Hrvatska",
       "title": "Pobuna srednjoškolaca u Makarskoj: Zbog hladnoće gotovo svi učenici napustili nastavu",
@@ -1180,6 +2002,12 @@
       "published_utc": "2026-12-08T19:55:05+00:00"
     },
     {
+      "source": "Google News HR",
+      "title": "Yeah, the thing is… So, hmm… In the book, uh… It’s just that... - Kottke.org",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1QdzhveWdrdUI2VGNjcjZaRHk0Yi02Mjhpci1WV1lmT2lBUG9LaVFudHBMbGZYYnV1NzBxUmpPMzhZeXVJR0VzY0kwOVlCOEFSZkZNRFc4b1M?oc=5",
+      "published_utc": "2026-12-08T19:53:09+00:00"
+    },
+    {
       "source": "Index.hr",
       "title": "Amerikanac čekao 41 godinu na pogubljenje. Sad je optužba protiv njega odbačena",
       "link": "https://www.index.hr/vijesti/clanak/amerikanac-desetljecima-cekao-da-ga-pogube-sad-je-optuzba-protiv-njega-odbacena/2866227.aspx",
@@ -1388,6 +2216,12 @@
       "title": "Milanović: \"Bude li zdrave pameti u susjedstvu, znanja HRZ-a neće trebati upotrijebiti\"",
       "link": "https://n1info.hr/vijesti/milanovic-hrz-znanja-kao-odvracanje-ne-za-primjenu/",
       "published_utc": "2026-12-08T16:50:41+00:00"
+    },
+    {
+      "source": "Google News HR",
+      "title": "iOS 27.3 gives Apple’s Calendar app convenient new advantage - 9to5Mac",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYUdWNEJjMC00M05xb2J6MnM4dFQ3SkZxc2ZFRV9EcmdCdnpJZG5kWHpaN002ZVVTMnlNVlVMVkd4cVNremlkNnZybDlINDZvNlhrMHpMSFBYcTMwekVvMnhSQ2lMZmJoWHZUcHlvM2t1WFR0UVRhalQxS3ZnaWREbGttNmNmM0h1ZUtTRGJoRnhrSjhqS3c?oc=5",
+      "published_utc": "2026-12-08T16:42:00+00:00"
     },
     {
       "source": "Google News HR",
@@ -2222,1338 +3056,6 @@
       "title": "Sam Darnold, Seahawks' offense have impressive showing against Cowboys - ESPN",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVkxUeThFWldUT0ZSZllkWl9KTlM3eUlldTF6Z3M4RW1ELUgwS051QUdodVhNakk3ZXMyTlZpLWVzN1RxYkhnTEZYYVliYWctczdVN2tsaFR2N0p2R09WQ2kxV1ROWG9kWDdtczItRkZDbnhIalZyQWlkNDAwN1oxYzVBV0dDcVVhMnljbERCb2V5Rm9xMVVoag?oc=5",
       "published_utc": "2026-12-08T04:31:00+00:00"
-    },
-    {
-      "source": "Tportal",
-      "title": "Hrvatska želi povratak iseljenika, ali i strane radnike: Kako pomiriti demografiju i ekonomiju?",
-      "link": "https://www.tportal.hr/vijesti/clanak/hrvatska-zeli-povratak-iseljenika-ali-i-strane-radnike-kako-pomiriti-demografiju-i-ekonomiju-20261207",
-      "published_utc": "2026-12-08T03:00:00+00:00"
-    },
-    {
-      "source": "Tportal",
-      "title": "IT-jevci, tražite posao? Izdvojili smo nekoliko zanimljivih oglasa",
-      "link": "https://www.tportal.hr/tehno/clanak/it-jevci-trazite-posao-izdvojili-smo-nekoliko-zanimljivih-oglasa-20261207",
-      "published_utc": "2026-12-08T03:00:00+00:00"
-    },
-    {
-      "source": "Google News HR",
-      "title": "French billionaire Vincent Bollore slapped at opening of graft trial - DW.com",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE04WmZkN3NKeTBpQVZLTGNSN25Ba0plcndPMDF5bWdGQWJ2N2R4Qzk1bmswclU5dFRZdnRVNnZaLWZJNGdmNlQwdTdRWG1yMkQ1TWc3a2R3SmVOc0NYU2lXbFBvaU1pSHpKejdVMHA2dWh4MUHSAXNBVV95cUxQSHNRNnBQSHpvdkNJcnVKRU11bElDRGpvbXFxU3I1SHg2TkhXbTVFS2c3MjhGcTh1VGJ6X3pENmRkdnlMbV9fS21STm54RmxvLXpQMGVDVldxMl9zRXpCR3RzekZ2OXRUQ3owV3NOVDlhOWpn?oc=5",
-      "published_utc": "2026-12-08T02:47:48+00:00"
-    },
-    {
-      "source": "Google News HR",
-      "title": "District attorney will launch independent probe into ICE shooting in San Antonio - The Washington Post",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdlFacWhPaU96QkVlOWJSZDVlVkR5QURGWEVhVEMtN3pfdUk4SEZ6eDZfd04zc1B2RHVoVWZEYU00eEtBajVKUFdxbGlPN3J0Z3lzTW8ydU5vQWhTNzZ5eVAzeUJ2NmRNVUlLazZfN3A0LVpTUVhNWW5tMnFCbmlGRnhKTTVaQ1lFSTJ6ajg0ZXV1d2VrM3VLNlFyQkVGaDh0WTRHWktDWFhOMVh0QzdGcldFTnJxZw?oc=5",
-      "published_utc": "2026-12-08T02:45:05+00:00"
-    },
-    {
-      "source": "Google News HR",
-      "title": "Cowboys vs. Seahawks live updates, inactives, where to watch: Seattle fighting for playoff spot, Dallas tries to rebound from crushing Thanksgiving Day loss - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMjIxNk43Slg1bEZFOUFYc2VyNFlFdnk3b0M4U0hxTU1HVVU1Q0lpVDF4MURJV0p5VC0yN3M4YXVwemZBNWFnNkJmYTROblNCbDU1alRtOHBRNDk1TW53MzdXM2IwbnpMVUFrN0M4Yk1GNWEwYzRCSElheWtRU20wVm5PcHZlWHRFbXl0QVBxVEp0dWxOWVlVRERHbzZ2ZWZKQzJrNWZkOUFrOFVvNlVMb2txWFlFZ050Ql9uNExtX2piSFFjcVNzTEs1azZ4cEswdWl3VWNOWGtfNXhVNnZ3?oc=5",
-      "published_utc": "2026-12-08T02:41:00+00:00"
-    },
-    {
-      "source": "Google News HR",
-      "title": "Republican senators turn their fury on Lutnick - Politico",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcUdjTEFHemoyMGZhTEhLNnRmTVpDc0Eyc0hXdlBoTmFyRlQ4LURmRXBacExxc0gxUUl6Z1E2SGZJZVpQWlRLZlk3anp2ZlYyZkFTWDY2NVFFWFdzVER3aXFkR25KTW1tVEhYTjdHRjlFYmZwLXAyc3VSUkFiRmNXTUU2Y2daSTg1V1pqQnJKR2Q4UFFrRmF2NkZ2V0hIZzNsY2xiSXNsMA?oc=5",
-      "published_utc": "2026-12-08T02:30:00+00:00"
-    },
-    {
-      "source": "Tportal",
-      "title": "Australci peticijom traže kraljevsko povjerenstvo za istragu nasilja nad ženama",
-      "link": "https://www.tportal.hr/vijesti/clanak/australci-peticijom-traze-kraljevsko-povjerenstvo-za-istragu-nasilja-nad-zenama-20261207",
-      "published_utc": "2026-12-08T02:00:00+00:00"
-    },
-    {
-      "source": "Google News HR",
-      "title": "In-N-Out Ordered to Pay More Than $21 Million in Disability Lawsuit - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNa09WQTBGZ1VyYVlvbnFlbGctVmpOVkxueElUdzhlRkZKZ2pjMC0tVnRuNUptMzItdnNXNjF6ZzdraDdXN3FFZ0JvM3RKU2xkem4zeTZubmxiemtfd3J1YVdmQ2xrQXhndjludTFGZnEzZkVhbXRrTEo3MGI2ajJRdUpuLUVVdWxmN2NZSnJB?oc=5",
-      "published_utc": "2026-12-08T01:58:55+00:00"
-    },
-    {
-      "source": "Google News HR",
-      "title": "Nvidia’s Top Lawyer Says He Wonders if Affair Colored Jensen Huang’s Decisions - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNV0xYZ053S2NaWlJwcUJDS2pOaHh2bnlRSHZFZWt1TThOZXRIZDkzQVVTSHM0ME1nMGVRaFpZaFhUMlY0dElmOFJFT002dm1BbEZjdWprWjJscFplVnBaZnJZck9fWGZocXEtb3J2T0M0OTB3V1k3TGNteDFZdWxtRzRyM0pBNUVFZ2MxLQ?oc=5",
-      "published_utc": "2026-12-08T01:53:29+00:00"
-    },
-    {
-      "source": "Google News HR",
-      "title": "Beach Boys' Mike Love's cause of death confirmed. Here's what his death certificate says - KCCI",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORm1PZElQd0RGWFl2aFR6SndlbVJrbVVoVzVlek5ETkZySGowUUdRYW9LenVObzJMQW9lQ01BcVdUbkhaTnFMYUdoSGNocXpsLWc4SFJ4NXh5bWpVNkFScktCWUhyVER2SUt2bVhkTzFpRmtFUHgyeXU3dzVFUVViQ1FR?oc=5",
-      "published_utc": "2026-12-08T01:48:00+00:00"
-    },
-    {
-      "source": "Google News HR",
-      "title": "Trump says he’s ‘entitled’ to use TikTok settlement money for triumphal arch - The Hill",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVGEzaF95dlNmd2RVSUpLTW5RRmpIVlJOUUhRTDRFRUR5cnBsSHVjOTd0TXhaTXFVVVlpejlxTmZhNVAxS0otVVBfbmw5UmFXbDduNVBVLVZ0S2R0OUZ5SXJaaXhEaFY1ZHFCMkVxUEVOWWxPX0tIa3EtSFk4MG9FR05RTlVrSGJL0gGOAUFVX3lxTFBiVno3VWR3UnJ5ZURhYWdlMVJreGI4elptMEtWV2d4ejR1QjZyZHlDMDZuS19zbFhQTXNfUm80c3N1eUxnaWZDY1FXdjJPX3lwRWVSUHJFb2ZpaGdVd1AzYlYyUWtkeWpHLVRsMVE1YURpNHRuT3phai1uTlRSdGd4eW16YWQ2M2FhTDVrY3c?oc=5",
-      "published_utc": "2026-12-08T01:38:00+00:00"
-    },
-    {
-      "source": "Google News HR",
-      "title": "Michigan coaching candidates: 7 names Wolverines could pursue after Kalen DeBoer doubles down with Alabama - CBS Sports",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSG52dXhJN0hVY2Y0OU9QeDFrOW1YTm1nc2Y0MmRqTUZRc2oxMGxGSDdDdGtxUTQtbEpLMjJELVktQkl2U0NuOEp2c0loVURXdU5CeEZia0FRN2tfX0lXbFZBN3luckQzY3NWNWNJS1pKX2ZCQTJzbUxmem4zdmtVeFdvekZBMUx3cFpROXlHRTJHdnRESTRpNEVScVFxTTVEbVE?oc=5",
-      "published_utc": "2026-12-08T01:37:17+00:00"
-    },
-    {
-      "source": "Google News HR",
-      "title": "German parties back unified candidate in state vote to block far-right AfD - Al Jazeera",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYm1mWW9GbmVOMXMxOG1WcmlPeHd1ckxPdUlJdkxabW1TaDhxdk9nRTdJUi1CbU9DLU9reVItbFdmWjlUcVhodHROOXU4T1k4UzZFQzA5c0U3Y240N0RmVDJDNVlxS3psWURoakxQT0dTd0l0aWV4NDNXODRFRGU5R3d5RHB5NzBLWlFRTXBua0dmNUZyeG9RNHdVOHV3Y3RTUmpXWWVPYkdZaXlISVBxQ0R6NV8xd9IBuwFBVV95cUxQdDJVMW95NTRiMC0zYXRZM0VqcnpOaGNoRzVCX1pxZXhGNUpiVzZZcmphSnl2djNReHNjaVlOd2lwRVhrUVlfVzNoOFp2aEs0a3QxZ2otallNMC1VQTR0RjhFVDFfRkU1cmZYNEdfRi1iQ1ZaMzdnWkxaVkcyUkMtMEJwbm4wY2NzOExNRDBkZkJpSWhadU1DOURJM2plNFhPUnhrUEs0NF9rTjJvNE5vUTVsRDUwYmQtLWdZ?oc=5",
-      "published_utc": "2026-12-08T01:35:56+00:00"
-    },
-    {
-      "source": "Google News HR",
-      "title": "Hegseth says no budget deal means end of Ukraine aid, European troop withdrawals - Politico",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWkdEajE1UVk0M3dXWTI0djZrMTFNSnZqekF4cGY2bjZwZFdPaFpOUUR2ZlZiY09EeFJ5X2QyTDR0V2tRdng5N2hRcFcwaGx4NFp2SG5LcUtnRGs2TUk3enJNSlN1OHczbFRSYmtCS0VSUnI1Tmh0NWlBYkRCV1poZjF6VUJIZENBOHlaNjRTSEJQamd5SEtOTEdMSkY5aC1lMmhvU29oemVfc2h2bkV3RzJkbzllcHJDcjNlUU4taWx3UUx1MEF5SQ?oc=5",
-      "published_utc": "2026-12-08T01:26:00+00:00"
-    },
-    {
-      "source": "Google News HR",
-      "title": "Schumer sets Democratic agenda: ‘Economic populism with a middle-American flavor’ - The Washington Post",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdkdONDR3bnJFaFY4SXp0ZUZpaFg3RVRIYVZwel8tZlo4MDNRZ2lXYllWNWtubTdkTGVETEx2eVFUMXgzWFNzMEN2VUhpaWg0M2ZCME5vNEx5eVhHTEVGMmlSckFEV1dlYS1jWDlrNGFRX1o4WmhibS1xV3Z3ZTNpYlFnZGVCTzVLcGFvZ3k2a0RMV2hGcDBpSklVb0VZMC1VdVR1dTl5SklYUFpmX0F4a0tQbTZENnJJV1g2WUR0MWR0UHg3cWRN?oc=5",
-      "published_utc": "2026-12-08T01:23:31+00:00"
-    },
-    {
-      "source": "Google News HR",
-      "title": "A 17-year-old is indicted on murder charges in the Chinese chef's NYC subway beating death - AP News",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRWhZaDB6NTd6SGY3cy00Z2UtUVhJWjVBSEZIeUtkaUF6RTdSR0xFVTBhZllEMDhOeV9oX1djMTRHSDRoa3NKQjdTUml6bXU3WkNMZG13UmpORzRrd2g0SGxySlBpWFlqemRuVkpqdHpuOFVxNTdTVnlES2tMT0JFdG1zVDh5a25PVGZIejZTZGgya1JqVWR2MXBHSFZNTjFmbEE?oc=5",
-      "published_utc": "2026-12-08T01:18:00+00:00"
-    },
-    {
-      "source": "Google News HR",
-      "title": "Trump will attend Kennedy Center Honors, White House confirms - The Washington Post",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQd3B3SFA0NHVCZWNGakE4RmJSUlUyLU9hYkhYNWtxUllzeDBCWHhsbE1lRmJqSGhpYkIxdENTMEdyMFVzSmpCeGkyTlhKRm16N2VpTEF3OThkVk41TklHNEljdC1aN2pxVFV3cHRNNFNZUEhpckNzRTh3aEZzZnhEZ0N3SXJaSGM4TG5wZjY1aGNaRnBUV1B1ZWxVSnJoeHZHRlpQcEZLQWxtREJqWDZhckN3?oc=5",
-      "published_utc": "2026-12-08T01:02:14+00:00"
-    },
-    {
-      "source": "Tportal",
-      "title": "Ulagači više ne vjeruju slijepo u AI: Sve ih više zanima hoće li se golema ulaganja isplatiti",
-      "link": "https://www.tportal.hr/tehno/clanak/ulagaci-vise-ne-vjeruju-slijepo-u-ai-sve-ih-vise-zanima-hoce-li-se-golema-ulaganja-isplatiti-20261207",
-      "published_utc": "2026-12-08T01:00:00+00:00"
-    },
-    {
-      "source": "Google News HR",
-      "title": "Vance says US told Nvidia's Jensen Huang he is not under investigation - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcS03ZXV6eEgwdXNUQ0ZvUWdmM3Eza0RJTlhsWTM0cVZPdV9zdnZmNW9lOWF6TjZCN21OVXB1aGVzVk9WZUhDZzdwQ0RIaTdkTGFSUWdHd0J5V1lPeXRfX1MzcTZxRnF5WnZRdVV1Q1o0eGd1MHhnc2hkWGNpcFlUMmVtel9IbU9VMlRrbUZsem5Kc1ZBdnRHOE1LMWQwaENQMlA0YzI5eC1oanl3OUNBSA?oc=5",
-      "published_utc": "2026-12-08T00:44:32+00:00"
-    },
-    {
-      "source": "Google News HR",
-      "title": "Chargers fire offensive coordinator Mike McDaniel amid their worst season in decades - Los Angeles Times",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNl9JLWdJMUtybmtCQ3VDY1RwQkFQQ3F4V0VyUW1BdTVzb25veW9WRHM1T0JiM3doSHpkMnR1MTlWeUFGT3Eybjk1RGEwaGR4ckhGS09LR3pqcXB1Y1ZXUVYxbDl0VDBHNDcxV2ZzSWtLV2ItT3o3LWR5d1JwQ2ZFODk0c0RCYW9MbERHTVlwYkZDaDl5TVM4WWlCN05sRWZlMXpGNWIxcTZ1dw?oc=5",
-      "published_utc": "2026-12-07T23:57:00+00:00"
-    },
-    {
-      "source": "Google News HR",
-      "title": "Eisenkot moves to form new Israeli government, but Netanyahu not giving up - PBS",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcGlEM3o1cFc4WGJFdEd0bkVwZGUtVlBzdWxfRXZtT2stRmdKRHJGQ0t6NlJHZ2EwUDZwRkVEWDB4ZU1TZUpLN0diSjRmLWlGWXdUTEE5cGpBZDdFbWtNczVJSHdzSmhabXNINWJiWVkwTlQyOHBJbmMyM2ZKdWwzR0tBYTNUSWJiNTUtTXZrMHpFUDMwRHRxNjM3SUNaQWFUa2UyNGVTcmY3d1U?oc=5",
-      "published_utc": "2026-12-07T23:53:49+00:00"
-    },
-    {
-      "source": "Google News HR",
-      "title": "More than 100 states pledge to uphold rules of war at Jordan conference - Al Jazeera",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVkZCd0VUTzZGdF84MmJmUXpldFlIOWZHdldCX1owS3hWSjhRYkJWcTV6Q1I0cEh0LThKdmhCQkdmc2pSTHJQN1ltWTc0NWJpcUVBZ3dwRTFmZ3hIaVg1c25GY2NIbFR3UVJrZTd5Uk42SmdzRzBLOVZfaTU2TVNGdDBYeFVtSlVteV9NcW1mTkFsZ09FWmplT0tPXzNoTGp3ZTJpQXJMWjZWNGoxXzFabWJB0gG3AUFVX3lxTE5EN3JITEZtVTNDUTctQWxVVGNWbkp4bHFNMzh0N1M2U2YxNVNZM2xpN09jc1ZmSHUwTjFSWWozQ0d2dGQ1V2hIOEs3ZnkzbTdkSXh0X1pFaFdoMndPZFV4UEdydWd4el9NcXVOQzA1R21uOGxlUlZaMUg0Y21SWnhPTHpkc2xZWE4ybGtxVkFKZ2ZadElpRDJVNUZLNEZ1cHM5djJfRGY2RGZqOUppSFd5aDNFZ2R6dw?oc=5",
-      "published_utc": "2026-12-07T23:35:37+00:00"
-    },
-    {
-      "source": "Google News HR",
-      "title": "Tesla and SpaceX end talks over merger that would’ve resulted in largest deal ever - NBC News",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZUstOHQtRXdLZDdMOVRvS3NpRVN5aWYzQ05wd0FjZEdzeTlFSkRDREIxQU0tTlpBWnpQLXFhb3RKMG5FSVZOa3dyMS1HQzZBZTNaMUlfTndUcWlaUEtnZTExdW8wREFPN3o2V3NLQ3o1Y2Z0Z3RldUpPalNxMTMzdy1wRUJfSWc0Y2ZUQjVMUDQ3VmpiUVc0Tjd5TlpFcEYyd0J4bTFMbw?oc=5",
-      "published_utc": "2026-12-07T23:33:13+00:00"
-    },
-    {
-      "source": "Google News HR",
-      "title": "‘Beach Boys’ Mike Love Cause Of Death Revealed - Deadline",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRTV3d0NGbXQ2OXd6TUw0eHZqMDY3UUU2S0ZlZWVLVlZfcngyU3J6S3NUU2k0Vnp3TFF2TWZGOTQtTmNDWjdOdGFVcmw4eTBidnhGa0Zjc2hUeHQtQ2htelpzc3czQTYwU2h1MHRFYktRdG5ZRzR2WTZWVjh4eFdvNG1R?oc=5",
-      "published_utc": "2026-12-07T23:28:00+00:00"
-    },
-    {
-      "source": "Google News HR",
-      "title": "WWE legend’s grandson, 3, died by gunshot - AL.com",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUERIWHRPYmdYa0ozTVg3dGo1VlFGMTd3ZktEakszSHRCN2tPYVBpeWxKTGY0ODY4angtVE9RX0IxWm8yRTdLMGVYTmFfNFFEV0U1OGhVQWtkcG1TdmRoX2hyZ0tCcnBYMG9nYjRlVXZsNktDRkNud2Q1Zk5TWG5jNNIBlAFBVV95cUxQR1FtUEpCN0Z2bGhiMnQtX1BWNHJialJiRTROeC1adlQzR2RUbGZSYTBBaWFjek9LelRzQnF1NHQ2WGxqMGF5WG9BMjNuMmRudUZyTURMOUpIYi1wSnBabUFmZnNQRmRqWmIzUXItUUp5c1NWUDB0ZUhDamFUTS1vbDRacnYxRlloMEhuSTloMHdMWmRl?oc=5",
-      "published_utc": "2026-12-07T23:14:00+00:00"
-    },
-    {
-      "source": "Index.hr",
-      "title": "AI bi mogao probiti zaštitu NATO-ovih podataka: \"Prijetnju shvaćamo ozbiljno\"",
-      "link": "https://www.index.hr/vijesti/clanak/ai-bi-mogao-probiti-zastitu-natoovih-podataka-prijetnju-shvacamo-ozbiljno/2865778.aspx",
-      "published_utc": "2026-12-07T23:07:00+00:00"
-    },
-    {
-      "source": "Tportal",
-      "title": "Iz Rusije preko Srbije u EU prevozili eksploziv i borbene dronove: Optuženo sedam osoba",
-      "link": "https://www.tportal.hr/vijesti/clanak/iz-rusije-preko-srbije-u-eu-prevozili-eksploziv-i-borbene-dronove-optuzeno-sedam-osoba-20261208",
-      "published_utc": "2026-12-07T23:04:00+00:00"
-    },
-    {
-      "source": "Google News HR",
-      "title": "Would the Browns be better than 7-5 had Shedeur Sanders started over Deshaun Watson from Week 1? Mary Kay Cabot - Cleveland.com",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOeEM4SUk1SVAwTE42ck5jMXlKZ3VOTXp4QzI3LXY5SWFwV0FEdXJtVWZTWmhrcVdTYUZTS3QzY3hPRlpCTmR4enIzREZwa0pHVHFHZVg3a3JqY05MSmpMUmUyRmZhMDRYbXF6eGw2MzZpajJhNHlEQ2dRa194N1VTQk04endTNGM1NjNzSmttLURxVWY5TWxucEhQRlNqN1RUTFllZUtGcHQxTUhUNTNxU2lWSUY1NWVKYVhNV09fTkdvT3l5U2xMN1N6NFQ2U2l5cHp2eXZIeThWVzhrUzRqbnJUMlpBaER0NUtwaA?oc=5",
-      "published_utc": "2026-12-07T23:02:00+00:00"
-    },
-    {
-      "source": "Tportal",
-      "title": "Dnevni horoskop za 8.12.: Bikovima se smiješi veća plaća, Rakovi otkrivaju nečiju simpatiju",
-      "link": "https://www.tportal.hr/lifestyle/clanak/dnevni-horoskop-za-8-12-bikovima-se-smijesi-veca-placa-rakovi-otkrivaju-neciju-simpatiju-20261207",
-      "published_utc": "2026-12-07T23:00:00+00:00"
-    },
-    {
-      "source": "Google News HR",
-      "title": "Donald Trump receives fancier Knicks championship ring than assistant coaches: Sources - The Athletic - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVzhuY0tiQVpuSjhpdnZtU1hhZGhyQkFwUFJteXliWDRVQkFXR3pfbE5ubWxqaHVySklIN3haRW1BRmZQdnlYSExMbFFZM04tWEJVeDVXLWZ3czZkSGN4eTJSTGdWU2x4enRzZ29BNDZIX2U0UXRFMndockk4WWtEeUlMc25FUnIzbDRlUzlFYmprYXg1WGlTbXRyb1J0SGhUUTdEOGl1QTNIVW01dWh1WEZEWE9fRURMSFd6WA?oc=5",
-      "published_utc": "2026-12-07T22:48:31+00:00"
-    },
-    {
-      "source": "Tportal",
-      "title": "Vlasnica je odvela kujicu u salon za pse: Njezina reakcija nasmijala je tisuće",
-      "link": "https://www.tportal.hr/lifestyle/clanak/vlasnica-je-odvela-kujicu-u-salon-za-pse-njezina-reakcija-nasmijala-je-tisuce-20261207",
-      "published_utc": "2026-12-07T22:47:00+00:00"
-    },
-    {
-      "source": "Index.hr",
-      "title": "Nvidijin odvjetnik: Nismo sumnjali da bi naši čipovi mogli završiti u Kini",
-      "link": "https://www.index.hr/vijesti/clanak/nvidijin-odvjetnik-nismo-sumnjali-da-bi-nasi-cipovi-mogli-zavrsiti-u-kini/2865777.aspx",
-      "published_utc": "2026-12-07T22:44:00+00:00"
-    },
-    {
-      "source": "Tportal",
-      "title": "Severina otkrila tko su za nju heroji, a odgovorila i na usporedbe s Thompsonom",
-      "link": "https://www.tportal.hr/showtime/clanak/severina-odgovorila-na-prozivke-iz-sabora-samo-sam-otpjevala-pjesmu-koju-razumije-cijela-hrvatska-20261207",
-      "published_utc": "2026-12-07T22:44:00+00:00"
-    },
-    {
-      "source": "Tportal",
-      "title": "Njemačka gubi bitku s Kinom u još jednoj važnoj industriji, Bruxelles sprema protumjere",
-      "link": "https://www.tportal.hr/biznis/clanak/europa-mijenja-pravila-igre-kina-joj-postaje-prevelik-trgovinski-i-industrijski-rizik-20261207",
-      "published_utc": "2026-12-07T22:43:00+00:00"
-    },
-    {
-      "source": "Tportal",
-      "title": "Institut koji desetljećima prati svjetsko naoružanje objavio je podatke kakve još nije zabilježio",
-      "link": "https://www.tportal.hr/vijesti/clanak/institut-koji-desetljecima-prati-svjetsko-naoruzanje-objavio-je-podatke-kakve-jos-nije-zabiljezio-20261207",
-      "published_utc": "2026-12-07T22:31:00+00:00"
-    },
-    {
-      "source": "Tportal",
-      "title": "Korak bliže povratku na Eurosong: Jacques Houdek oglasio se nakon prolaska na Doru",
-      "link": "https://www.tportal.hr/showtime/clanak/korak-blize-povratku-na-eurosong-jacques-houdek-oglasio-se-nakon-prolaska-na-doru-20261207",
-      "published_utc": "2026-12-07T22:19:00+00:00"
-    },
-    {
-      "source": "Index.hr",
-      "title": "VIDEO Američki vojnik zaradio 400.000 dolara jer se kladio na pad Madura. Sad mu sude",
-      "link": "https://www.index.hr/vijesti/clanak/video-americki-vojnik-zaradio-400000-dolara-jer-se-kladio-pad-madura-sad-mu-sude/2865775.aspx",
-      "published_utc": "2026-12-07T22:15:00+00:00"
-    },
-    {
-      "source": "Tportal",
-      "title": "Hrvatski ruralni turizam dobio svoje laureate, šampionska titula ide na Dugi otok",
-      "link": "https://www.tportal.hr/biznis/clanak/hrvatski-ruralni-turizam-dobio-svoje-laureate-sampionska-titula-ide-na-dugi-otok-20261207",
-      "published_utc": "2026-12-07T22:11:00+00:00"
-    },
-    {
-      "source": "Index.hr Sport",
-      "title": "Kyrgios se napio i navodno dobio šamar. Krivo prozvali najljepšu tenisačicu svijeta",
-      "link": "https://www.index.hr/sport/clanak/kyrgios-se-napio-i-navodno-dobio-samar-krivo-prozvali-najljepsu-tenisacicu-svijeta/2865774.aspx",
-      "published_utc": "2026-12-07T22:09:00+00:00"
-    },
-    {
-      "source": "Index.hr",
-      "title": "Nepal proglasio mrtvima gotovo 4000 nestalih u poplavama, među njima 70 Amerikanaca",
-      "link": "https://www.index.hr/vijesti/clanak/nepal-proglasio-mrtvima-gotovo-4000-nestalih-u-poplavama-medju-njima-70-amerikanaca/2865769.aspx",
-      "published_utc": "2026-12-07T22:05:00+00:00"
-    },
-    {
-      "source": "Tportal",
-      "title": "Filmska scena u Puli: Provalnik kroz razbijeno staklo izašao ravno pred naoružanu policiju",
-      "link": "https://www.tportal.hr/vijesti/clanak/drama-u-centru-pule-provalio-u-trgovinu-a-onda-je-stigla-policija-20261207",
-      "published_utc": "2026-12-07T22:04:00+00:00"
-    },
-    {
-      "source": "Tportal",
-      "title": "Mariah Carey pripada znaku koji ne traži tuđe odobravanje: Ne pokušava se svidjeti svima",
-      "link": "https://www.tportal.hr/lifestyle/clanak/mariah-carey-pripada-znaku-koji-ne-trazi-tude-odobravanje-ne-pokusava-se-svidjeti-svima-foto-20261207",
-      "published_utc": "2026-12-07T22:04:00+00:00"
-    },
-    {
-      "source": "Tportal",
-      "title": "'Sram me što antisemitizam ponovo jača': Merz zapalio svijeću za Hanuku u Berlinu",
-      "link": "https://www.tportal.hr/vijesti/clanak/sram-me-sto-antisemitizam-ponovo-jaca-merz-zapalio-svijecu-za-hanuku-u-berlinu-20261207",
-      "published_utc": "2026-12-07T21:57:00+00:00"
-    },
-    {
-      "source": "Index.hr Sport",
-      "title": "Trebao je to biti derbi. Završilo je 6:1",
-      "link": "https://www.index.hr/sport/clanak/trebao-je-to-biti-derbi-zavrsilo-je-61/2865772.aspx",
-      "published_utc": "2026-12-07T21:55:00+00:00"
-    },
-    {
-      "source": "Index.hr",
-      "title": "Evakuirana vojna baza u Velikoj Britaniji, oglasilo se Ministarstvo obrane",
-      "link": "https://www.index.hr/vijesti/clanak/u-londonu-evakuirana-vojna-baza-oglasilo-se-ministarstvo-obrane/2865764.aspx",
-      "published_utc": "2026-12-07T21:52:00+00:00"
-    },
-    {
-      "source": "Tportal",
-      "title": "Ovo zvuči kao znanstvena fantastika: Ruski novi projekt je nevjerojatan",
-      "link": "https://www.tportal.hr/vijesti/clanak/rusi-zele-stvoriti-biodronove-tvrde-da-mogu-upravljati-golubovima-na-daljinu-20261207",
-      "published_utc": "2026-12-07T21:52:00+00:00"
-    },
-    {
-      "source": "Index.hr Sport",
-      "title": "Pogledajte dramu na Rujevici",
-      "link": "https://www.index.hr/sport/clanak/pogledajte-dramu-na-rujevici/2865768.aspx",
-      "published_utc": "2026-12-07T21:51:00+00:00"
-    },
-    {
-      "source": "N1 Hrvatska",
-      "title": "Zdravija je od mliječne, ali postoji kvaka: Što trebate znati o tamnoj čokoladi",
-      "link": "https://n1info.hr/magazin/cooking/zdravija-je-od-mlijecne-ali-postoji-kvaka-sto-trebate-znati-o-tamnoj-cokoladi/",
-      "published_utc": "2026-12-07T21:49:11+00:00"
-    },
-    {
-      "source": "Tportal",
-      "title": "Jakirović nije imao sreće u ždrijebu FA kupa; evo koga je izvuka",
-      "link": "https://www.tportal.hr/sport/clanak/jakirovic-nije-imao-srece-u-zdrijebu-fa-kupa-evo-koga-je-izvuka-20261207",
-      "published_utc": "2026-12-07T21:49:00+00:00"
-    },
-    {
-      "source": "Tportal",
-      "title": "Na mjestu na kojem je počela njegova velika glazbena priča: Split pjesmom proslavio Oliverov rođendan",
-      "link": "https://www.tportal.hr/showtime/clanak/na-mjestu-na-kojem-je-pocela-njegova-velika-glazbena-prica-split-pjesmom-proslavio-oliverov-rodendan-foto-20261207",
-      "published_utc": "2026-12-07T21:48:00+00:00"
-    },
-    {
-      "source": "Tportal",
-      "title": "Trudnoća ne mijenja samo tijelo žene: Evo što se događa s mozgom",
-      "link": "https://www.tportal.hr/lifestyle/clanak/trudnoca-ne-mijenja-samo-tijelo-zene-evo-sto-se-dogada-s-mozgom-20261207",
-      "published_utc": "2026-12-07T21:44:00+00:00"
-    },
-    {
-      "source": "Google News HR",
-      "title": "Trump wants to fund his arch with TikTok settlement money. Critics call it illegal - NPR",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQV9CT1g1MnhzRHZ6TjJ6R0lzVmxPY1N4bkFsSU53d01LQV85UTRXY2hPLWZZT3RTM2xfb0poYV9BcDFQNldnTUlUX21ldE5JZGg0R3NRN05xbERtUzF4RUcwZURYZTlGRmpSdTh5N0ZWUXRtZkxib2dqeTlsTW1IT1Btd1NNQQ?oc=5",
-      "published_utc": "2026-12-07T21:38:10+00:00"
-    },
-    {
-      "source": "Google News HR",
-      "title": "House, Senate GOP clash over rival bids to prevent shutdown - The Hill",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbFhVZDYyM0xpd1pkY19MRnM4dXg5eFo2MnpUcGdkU0JVVEFvQU9IT3VFZ2NqenNJTlNNUVdUdFl2dFpvZ2FOUkFsa0R1SFZCUGl6Zl9CUXVZMlFlNUlpVERENkpxREFZWHRzZzJhazdRem9GbVUxNXVJSDFaN0tvYjJBWnBxQdIBiwFBVV95cUxPdTl0eExOdmNBODkwU0pJamxNS2xXZXR6cEpuZGxSSnN1VVJTeFYzejZKT2g2X0dhU2V3ZkJIYkU1ay1FZWdfRWNUbWJuWlJkREE3ZGZ4enRTYU9TeEFQTmIyTWdrU2szVFhZbXViVFpleldpbVFQOEFmVlNTLS1YdmJEdlV0U2ctMzdF?oc=5",
-      "published_utc": "2026-12-07T21:36:00+00:00"
-    },
-    {
-      "source": "Index.hr",
-      "title": "Merz: Sram me što antisemitizam ponovno jača u Njemačkoj",
-      "link": "https://www.index.hr/vijesti/clanak/merz-sram-me-sto-antisemitizam-ponovno-jaca-u-njemackoj/2865763.aspx",
-      "published_utc": "2026-12-07T21:32:00+00:00"
-    },
-    {
-      "source": "Tportal",
-      "title": "Banksyju su bila dovoljna dva poteza da oda počast legendarnom glumcu",
-      "link": "https://www.tportal.hr/showtime/clanak/banksyju-su-bila-dovoljna-dva-poteza-da-oda-pocast-legendarnom-glumcu-20261207",
-      "published_utc": "2026-12-07T21:31:00+00:00"
-    },
-    {
-      "source": "Index.hr Sport",
-      "title": "Novi detalji o planu otmice Mbappea. Bio je na popisu",
-      "link": "https://www.index.hr/sport/clanak/novi-detalji-o-planu-otmice-mbappea-bio-je-na-popisu/2865761.aspx",
-      "published_utc": "2026-12-07T21:28:00+00:00"
-    },
-    {
-      "source": "Index.hr",
-      "title": "Srbija podigla optužnicu protiv 7 ljudi zbog krijumčarenja oružja iz Rusije u EU",
-      "link": "https://www.index.hr/vijesti/clanak/srbija-podigla-optuznicu-protiv-7-ljudi-zbog-krijumcarenja-oruzja-iz-rusije-u-eu/2865756.aspx",
-      "published_utc": "2026-12-07T21:19:00+00:00"
-    },
-    {
-      "source": "Index.hr",
-      "title": "Velika studija otkrila vezu između kemikalija u hrani i bolesti srca i dijabetesa",
-      "link": "https://www.index.hr/vijesti/clanak/velika-studija-otkrila-vezu-izmedju-kemikalija-u-hrani-i-bolesti-srca-i-dijabetesa/2865759.aspx",
-      "published_utc": "2026-12-07T21:17:00+00:00"
-    },
-    {
-      "source": "N1 Hrvatska",
-      "title": "Kovačević o dolasku Pape: Crkva očekuje Stepinčevu kanonizaciju, a politika je zapela u srednjem vijeku",
-      "link": "https://n1info.hr/vijesti/kovacevic-o-dolasku-pape-crkva-ocekuje-stepincevu-kanonizaciju-a-politika-je-zapela-u-srednjem-vijeku/",
-      "published_utc": "2026-12-07T21:16:38+00:00"
-    },
-    {
-      "source": "Google News HR",
-      "title": "Top US commander asks what ‘victory’ in Iran looks like, underscoring confusion over Trump’s strategy - CNN",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0ya3JWVUN0Mnk3RUlnZXFCdVJBTkE3RUVubmFmdlkyMGE0TEdrMzIzM291bXZ0N2hLbWRmVjF4RFJSeWJqbW9MWXE1LS1fZkFIa0NBSHZzcklieHdxTlB6ZFBfcHAzUUxJcFVnMnFxb09lbE5ZRUFtX0dKSQ?oc=5",
-      "published_utc": "2026-12-07T21:14:22+00:00"
-    },
-    {
-      "source": "Index.hr Sport",
-      "title": "Bilić otkrio s kojom je reprezentacijom pregovarao prije Hrvatske: Bilo je razgovora",
-      "link": "https://www.index.hr/sport/clanak/bilic-otkrio-s-kojom-je-reprezentacijom-pregovarao-prije-hrvatske-bilo-je-razgovora/2865758.aspx",
-      "published_utc": "2026-12-07T21:13:00+00:00"
-    },
-    {
-      "source": "Index.hr",
-      "title": "SAD i Rusija nisu podržali rezoluciju UN-a o zaštiti bolnica u ratu",
-      "link": "https://www.index.hr/vijesti/clanak/sad-i-rusija-nisu-podrzali-rezoluciju-una-o-zastiti-bolnica-u-ratu/2865754.aspx",
-      "published_utc": "2026-12-07T21:11:00+00:00"
-    },
-    {
-      "source": "N1 Hrvatska",
-      "title": "Zaboravite ruke u džepovima i duge korake: Ortoped otkrio kako hodati da spriječite padove i prijelome na poledici",
-      "link": "https://n1info.hr/zdravlje/ortoped-savjetuje-kako-izbjeci-padove-i-prijelome-na-ledu-07122026/",
-      "published_utc": "2026-12-07T21:10:54+00:00"
-    },
-    {
-      "source": "Index.hr Sport",
-      "title": "Tottijeva nogometna škola otišla u stečaj. Protiv njegova brata vodi se istraga",
-      "link": "https://www.index.hr/sport/clanak/tottijeva-nogometna-skola-otisla-u-stecaj-protiv-njegova-brata-vodi-se-istraga/2865752.aspx",
-      "published_utc": "2026-12-07T21:00:00+00:00"
-    },
-    {
-      "source": "N1 Hrvatska",
-      "title": "Od štakora povezanih s AI-jem do golubova biodronova: Što razvija misteriozna ruska tvrtka?",
-      "link": "https://n1info.hr/magazin/tehnologija/rusi-tvrde-da-su-golubove-pretvorili-u-biodronove/",
-      "published_utc": "2026-12-07T20:58:54+00:00"
-    },
-    {
-      "source": "Google News HR",
-      "title": "Kelly Ripa, Mark Consuelos reveal son Michael got married - Good Morning America",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOM05zdzJLbzJ6b3loRzhNa0kydE5hRXdzMXlmeG4yN1Y4TkcyTWZxSEppZU5FU0thUU1sZVV4bDE3OGRxSzFEdzVVU29iSElLWDA2dnJnZmxMcEdOMmxacEEzM0FWNW8tTnJlZDhxVUhmMnVSYU52MVl1Ql8tNzhUcGF2Qk9ld09vNUgxc2FBQ1U4bGdXMG1FZGhHTlRSX1lOVXMyVUdZaGsxSGNOclJFedIBtgFBVV95cUxOSzNZcGhqN1FFbUFuVEVpN3A2S2JCWXBUcE9UT1c4b1cxMWdGMnlhSzdRalFZdlNzbzZLSFZHa3hzc3drWFNfQlBGVFNTVktGLUo3Z0NBWXNvcGN6QTM3T3RSUGRtYU9qV1prclFqa3k1OGNXdi1od3VnOEg5SnFlUWJ5a0xsZlhHb1RESUs0d2JoUjVXWC01TDFpTjQxNGRxcUdTMFo3SktfLXFIQ21mUnJMYXRXQQ?oc=5",
-      "published_utc": "2026-12-07T20:58:10+00:00"
-    },
-    {
-      "source": "Index.hr",
-      "title": "Zagreb dobio proračun od 3.3 milijarde eura. Za 25 zastupnika, protiv 17",
-      "link": "https://www.index.hr/vijesti/clanak/zagreb-dobio-proracun-od-33-milijarde-eura-za-25-zastupnika-protiv-17/2865753.aspx",
-      "published_utc": "2026-12-07T20:57:00+00:00"
-    },
-    {
-      "source": "Index.hr",
-      "title": "Tanker s plinom pogođen projektilom kod Omana, izbio požar",
-      "link": "https://www.index.hr/vijesti/clanak/tanker-s-plinom-pogodjen-projektilom-kod-omana-izbio-pozar/2865751.aspx",
-      "published_utc": "2026-12-07T20:57:00+00:00"
-    },
-    {
-      "source": "Index.hr",
-      "title": "Nasljednik Netanyahua obećava promjene, ali podržava izraelske ratove",
-      "link": "https://www.index.hr/vijesti/clanak/nasljednik-netanyahua-obecava-promjene-ali-podrzava-izraelske-ratove/2865745.aspx",
-      "published_utc": "2026-12-07T20:56:00+00:00"
-    },
-    {
-      "source": "Index.hr",
-      "title": "Trump pronašao novac za svoj slavoluk od 76 metara. Stiže iz nagodbe s TikTokom",
-      "link": "https://www.index.hr/vijesti/clanak/trump-pronasao-novac-za-svoj-slavoluk-od-76-metara-stize-iz-nagodbe-s-tiktokom/2865747.aspx",
-      "published_utc": "2026-12-07T20:55:00+00:00"
-    },
-    {
-      "source": "Index.hr Sport",
-      "title": "Izvučeni parovi FA kupa. Evo na koga idu Jakirović i Vušković",
-      "link": "https://www.index.hr/sport/clanak/izvuceni-parovi-fa-kupa-evo-na-koga-idu-jakirovic-i-vuskovic/2865750.aspx",
-      "published_utc": "2026-12-07T20:53:00+00:00"
-    },
-    {
-      "source": "Index.hr Sport",
-      "title": "Zabrljali su kod autogola i zaradili suspenzije. Kek na Poljud mora bez obojice",
-      "link": "https://www.index.hr/sport/clanak/zabrljali-su-kod-autogola-i-zaradili-suspenzije-kek-na-poljud-mora-bez-obojice/2865739.aspx",
-      "published_utc": "2026-12-07T20:53:00+00:00"
-    },
-    {
-      "source": "Index.hr",
-      "title": "NASA objavila prve snimke novog teleskopa. Na jednoj je 300 milijuna zvijezda",
-      "link": "https://www.index.hr/vijesti/clanak/nasa-objavila-prve-snimke-novog-teleskopa-na-jednoj-je-300-milijuna-zvijezda/2865748.aspx",
-      "published_utc": "2026-12-07T20:51:00+00:00"
-    },
-    {
-      "source": "N1 Hrvatska",
-      "title": "Pupovac na komemoraciji prozvao Vlajčića zbog spomen-parka na Medvednici: \"Nedostojni su uloga koje obnašaju\"",
-      "link": "https://n1info.hr/vijesti/pupovac-prozvao-vlajcica-zbog-spomen-parka-obitelji-zec/",
-      "published_utc": "2026-12-07T20:47:51+00:00"
-    },
-    {
-      "source": "Index.hr",
-      "title": "Pupovac: Sjećanje na srpske žrtve ne znači zaboravljanje hrvatskih",
-      "link": "https://www.index.hr/vijesti/clanak/pupovac-sjecanje-na-srpske-zrtve-ne-znaci-zaboravljanje-hrvatskih/2865744.aspx",
-      "published_utc": "2026-12-07T20:37:59+00:00"
-    },
-    {
-      "source": "N1 Hrvatska",
-      "title": "Sylvester Stallone: \"Danas se ne bi mogli snimiti ni Rocky ni Kum, mladi žive u Marvelovu svemiru\"",
-      "link": "https://n1info.hr/magazin/showbiz/stallone-danas-se-ne-bi-mogli-snimiti-ni-rocky-ni-kum-07122026/",
-      "published_utc": "2026-12-07T20:37:17+00:00"
-    },
-    {
-      "source": "Index.hr",
-      "title": "Vance o obaranju američkog F-16 kod Hormuza: \"Veće vojne operacije nisu opravdane\"",
-      "link": "https://www.index.hr/vijesti/clanak/vance-o-obaranju-americkog-f16-kod-hormuza-vece-vojne-operacije-nisu-opravdane/2865737.aspx",
-      "published_utc": "2026-12-07T20:30:00+00:00"
-    },
-    {
-      "source": "Index.hr",
-      "title": "Šef ureda Zelenskog: Rat s Rusijom ne može završiti jednim sastankom",
-      "link": "https://www.index.hr/vijesti/clanak/sef-ureda-zelenskog-rat-s-rusijom-ne-moze-zavrsiti-jednim-sastankom/2865741.aspx",
-      "published_utc": "2026-12-07T20:29:00+00:00"
-    },
-    {
-      "source": "Index.hr Sport",
-      "title": "Hrvat peti dribler svijeta do 18 godina. Slovenci ga žele u svojoj reprezentaciji",
-      "link": "https://www.index.hr/sport/clanak/cies-istrin-dragulj-peti-je-dribler-svijeta-medju-igracima-do-18-godina/2865738.aspx",
-      "published_utc": "2026-12-07T20:29:00+00:00"
-    },
-    {
-      "source": "N1 Hrvatska",
-      "title": "Izdavač Harryja Pottera dobio prvih 8,6 milijuna eura od AI diva zbog piratstva",
-      "link": "https://n1info.hr/magazin/kultura/izdavac-harryja-pottera-dobio-odstetu-od-ai-tvrtke-07122026/",
-      "published_utc": "2026-12-07T20:19:00+00:00"
-    },
-    {
-      "source": "Index.hr Sport",
-      "title": "Schildenfeld o hrvatskim sucima: Nervirate me svojom pojavom",
-      "link": "https://www.index.hr/sport/clanak/schildenfeld-o-hrvatskim-sucima-nervirate-me-svojom-pojavom/2865735.aspx",
-      "published_utc": "2026-12-07T20:08:00+00:00"
-    },
-    {
-      "source": "Index.hr Sport",
-      "title": "Ako suci guraju Dinamo prema naslovu, rade to očajno",
-      "link": "https://www.index.hr/sport/clanak/ako-suci-guraju-dinamo-prema-naslovu-rade-to-ocajno/2865690.aspx",
-      "published_utc": "2026-12-07T20:08:00+00:00"
-    },
-    {
-      "source": "Google News HR",
-      "title": "Scores of Arkansas Lawyers With Altered Bar Results Will Lose Licenses - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVDllREFnb0ZES3R4ZzQzUDFSVVZERndWS2RNaGRudmRCb0hrYlVxRUtKbU1IU2ZDR3hsVWRTQmVEUmQ5V2NZbE1RT0tJYjBZUzByYi02WFluOFhtRDhwbC1scXJCdTZjMFJsSUNGUnUzZzQ3YWhKWXRKNHJaX3I1Y3lZWjdKVHVFaTdSaVEtTUMwZkJhRXl4UTZn?oc=5",
-      "published_utc": "2026-12-07T20:07:47+00:00"
-    },
-    {
-      "source": "Index.hr",
-      "title": "Britanski premijer promijenio broj mobitela na zahtjev sigurnosnih službi",
-      "link": "https://www.index.hr/vijesti/clanak/britanski-premijer-promijenio-broj-mobitela-na-zahtjev-sigurnosnih-sluzbi/2865725.aspx",
-      "published_utc": "2026-12-07T20:07:00+00:00"
-    },
-    {
-      "source": "N1 Hrvatska",
-      "title": "Pregled dana (7.12.2026.)",
-      "link": "https://n1info.hr/video/pregled-dana/pregled-dana-7122026/",
-      "published_utc": "2026-12-07T20:06:43+00:00"
-    },
-    {
-      "source": "Index.hr",
-      "title": "Tinejdžeri u SAD-u nasmrt pretukli kuhara. Za obitelj prikupljeno 5 milijuna dolara",
-      "link": "https://www.index.hr/vijesti/clanak/tinejdzeri-u-sadu-nasmrt-pretukli-kuhara-za-obitelj-prikupljeno-5-milijuna-dolara/2865732.aspx",
-      "published_utc": "2026-12-07T20:06:00+00:00"
-    },
-    {
-      "source": "Index.hr",
-      "title": "Za uzgoj marihuane u Hrvatskoj prijeti zatvor. Kako je u EU-u?",
-      "link": "https://www.index.hr/vijesti/clanak/za-uzgoj-marihuane-u-hrvatskoj-prijeti-zatvor-kako-je-u-euu/2865565.aspx",
-      "published_utc": "2026-12-07T20:04:00+00:00"
-    },
-    {
-      "source": "Index.hr Sport",
-      "title": "Vejić bijesan na suce nakon Dinamovih 7:0: Pravite li nas budalama?",
-      "link": "https://www.index.hr/sport/clanak/vejic-bijesan-na-suce-nakon-dinamovih-70-pravite-li-nas-budalama/2865734.aspx",
-      "published_utc": "2026-12-07T20:02:25+00:00"
-    },
-    {
-      "source": "Index.hr",
-      "title": "Iran tvrdi da su četiri tankera eksplodirala u Hormuškom tjesnacu",
-      "link": "https://www.index.hr/vijesti/clanak/iran-tvrdi-da-su-cetiri-tankera-eksplodirala-u-hormuskom-tjesnacu/2865733.aspx",
-      "published_utc": "2026-12-07T20:02:00+00:00"
-    },
-    {
-      "source": "Google News HR",
-      "title": "French billionaire Bollore slapped on entering court as corruption trial begins - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSEFXVV9VWllmYXZDT0t0ZTF1V3RiekxyTkVyNHRhdXg3VFdObGctZkduVTBURFRNQ2VWU3JIaHJVWm96R0JMVnF1V2kxTmgwTmNveEFQeEZwNDJDNGtvbHBGVlRha0tvVVBPRjhuS3V0WkgxaFYyNEEzc2R1SkNualZrelIzOUNxSTF2cG5SNWRqcDhaZUphUU9SLW5MM0xOQ1pNTUV2SW5iYU5tSnNONmZhVQ?oc=5",
-      "published_utc": "2026-12-07T20:01:39+00:00"
-    },
-    {
-      "source": "Index.hr Sport",
-      "title": "Liga prvaka: Modrić 🤤, Benzema 🫢",
-      "link": "https://www.index.hr/sport/clanak/liga-prvaka-modric-benzema/2865729.aspx",
-      "published_utc": "2026-12-07T19:56:00+00:00"
-    },
-    {
-      "source": "Index.hr",
-      "title": "Bitcoin se djelomično oporavio nakon velikog pada",
-      "link": "https://www.index.hr/vijesti/clanak/bitcoin-se-djelomicno-oporavio-nakon-velikog-pada/2865724.aspx",
-      "published_utc": "2026-12-07T19:52:00+00:00"
-    },
-    {
-      "source": "Index.hr",
-      "title": "Trump prijeti povlačenjem vojske iz Europe i ukidanjem pomoći Ukrajini",
-      "link": "https://www.index.hr/vijesti/clanak/trump-prijeti-povlacenjem-vojske-iz-europe-i-ukidanjem-pomoci-ukrajini/2865718.aspx",
-      "published_utc": "2026-12-07T19:52:00+00:00"
-    },
-    {
-      "source": "Index.hr",
-      "title": "Gotovo 100 pritvorenika u američkom imigracijskom centru štrajka glađu",
-      "link": "https://www.index.hr/vijesti/clanak/gotovo-100-pritvorenika-u-americkom-imigracijskom-centru-strajka-gladju/2865722.aspx",
-      "published_utc": "2026-12-07T19:52:00+00:00"
-    },
-    {
-      "source": "Index.hr Sport",
-      "title": "Dinamova mašina lovi Kanea. Klub mu poručio: Imaš još tri tekme",
-      "link": "https://www.index.hr/sport/clanak/dinamo-se-pohvalio-nevjerojatnim-beljinim-ucinkom-u-jednom-je-najbolji-na-svijetu/2865730.aspx",
-      "published_utc": "2026-12-07T19:51:00+00:00"
-    },
-    {
-      "source": "N1 Hrvatska",
-      "title": "Bivši šef iz PNUSKOK-a priznao curenje podataka u aferi varaždinskih bolnica: USKOK sumnja da im je \"minirao\" još jedan slučaj",
-      "link": "https://n1info.hr/vijesti/bivsi-sef-pnuskok-a-priznao-odavanje-tajnih-podataka-07122026/",
-      "published_utc": "2026-12-07T19:47:41+00:00"
-    },
-    {
-      "source": "Google News HR",
-      "title": "Golden Globes snubs and surprises from Tom Cruise to 'You Can See Everything' - PBS",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYTU0Q0pheF9ST2dHRUNVV0g0QlNpWEpwd3ViR183QW5uM1pWUXZjdFBLaGJiaVFLa0lRdkNZYVJjRm1BTkwyWmtVbXNiUW4yRG84aEoxT01uMjFVNHBWX3oyQktPU0NyR3g2UDNPVndKNklOTlRlWWpqMlVjbm9mYW9kR0ZCcHVzcDdZMTdpZWV1Z2JPLU1ONFRYZnVpU0dMWXVIUUQ0ajRYdkdxamfSAbMBQVVfeXFMUEQ4aTREVUhSQURFeUFCQ0hSZjY4MHRnR1FjYXoxaWVTZmhnbjduX1RPV2hBYXQ5N2V1LWltY1R2UGo5ZlBKeWk1YkJ3ckVULS0wWTF3UDYtalVnOVlZRk5HTkxSVG1PdWs5MV9DdDZxQjdBV0RrQi1hYU81YTRGQ0MzYU9EWkZoSExKWnlYa1ZCdHZKUE1KdTc0V2E5ZndDdWNpWVpaQi1fSWVNN0o5ZUEtdEU?oc=5",
-      "published_utc": "2026-12-07T19:46:27+00:00"
-    },
-    {
-      "source": "Index.hr",
-      "title": "SAD ukinuo sankcije za petero osuđenika za ratne zločine iz BiH",
-      "link": "https://www.index.hr/vijesti/clanak/sad-ukinuo-sankcije-za-petero-osudjenika-za-ratne-zlocine-iz-bih/2865726.aspx",
-      "published_utc": "2026-12-07T19:42:00+00:00"
-    },
-    {
-      "source": "Google News HR",
-      "title": "Ranking every college football bowl game from worst to best - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUXd0cXZ5RGhLVDRRYmlRMWZISmI1UTV4Tl9oQVlrcHd3cFpZWEVqQU5HTFNGekJPVHhFeGJvME5XT3BKRFZaLUpyRUpHd3FQSjljNm1NaExPTWRYU3kzUllOTVZvUFNBQTdtWFhEZjNDcDZxTjBVMk1VNlZadERvcGZsYVdpZUN4c00wY2VIZVBBeVAyLUEzWUdENkl0R0FGakJKbWJzcjJVeldSbDlGaUtGS0swNS1MckxyLTdEeUVFZw?oc=5",
-      "published_utc": "2026-12-07T19:37:46+00:00"
-    },
-    {
-      "source": "N1 Hrvatska",
-      "title": "Rutte: Istočni položaji NATO-a ne mogu biti predmet pregovora",
-      "link": "https://n1info.hr/svijet/rutte-istocni-polozaji-nato-a-ne-mogu-biti-predmet-pregovora/",
-      "published_utc": "2026-12-07T19:36:47+00:00"
-    },
-    {
-      "source": "Index.hr Sport",
-      "title": "Jelavić nakon velikog povratka na Rujevici: Nadam se da ćemo nešto uzeti i Dinamu",
-      "link": "https://www.index.hr/sport/clanak/jelavic-nakon-velikog-povratka-na-rujevici-nadam-se-da-cemo-nesto-uzeti-i-dinamu/2865721.aspx",
-      "published_utc": "2026-12-07T19:30:00+00:00"
-    },
-    {
-      "source": "Index.hr",
-      "title": "Trumpovi potrošili 471 milijun dolara na izbore. Republikanci svejedno izgubili",
-      "link": "https://www.index.hr/vijesti/clanak/trumpovi-potrosili-471-milijun-dolara-na-izbore-republikanci-svejedno-izgubili/2865719.aspx",
-      "published_utc": "2026-12-07T19:29:00+00:00"
-    },
-    {
-      "source": "Index.hr Sport",
-      "title": "Kek nakon šokantnog remija na Rujevici: Ovo je neprihvatljivo",
-      "link": "https://www.index.hr/sport/clanak/kek-nakon-sokantnog-remija-na-rujevici-ovo-je-neprihvatljivo/2865716.aspx",
-      "published_utc": "2026-12-07T19:27:00+00:00"
-    },
-    {
-      "source": "Index.hr Sport",
-      "title": "Loše vijesti iz Barcelone. Kovačić se nije pojavio na treningu Cityja",
-      "link": "https://www.index.hr/sport/clanak/lose-vijesti-iz-barcelone-kovacic-se-nije-pojavio-na-treningu-cityja/2865717.aspx",
-      "published_utc": "2026-12-07T19:26:00+00:00"
-    },
-    {
-      "source": "N1 Hrvatska",
-      "title": "Kako je Ante Pavelić završio u Španjolskoj i zašto je ondje pokopan?",
-      "link": "https://n1info.hr/vijesti/ante-pavelic-bijeg-spanjolska-grob-madrid-povijest/",
-      "published_utc": "2026-12-07T19:24:49+00:00"
-    },
-    {
-      "source": "Index.hr",
-      "title": "JD Vance: Šef Nvidije nije pod istragom niti je ikada bio",
-      "link": "https://www.index.hr/vijesti/clanak/jd-vance-sef-nvidije-nije-pod-istragom-niti-je-ikada-bio/2865713.aspx",
-      "published_utc": "2026-12-07T19:22:00+00:00"
-    },
-    {
-      "source": "Index.hr",
-      "title": "Šef osiguranja u hrvatskom zatvoru pucao prema policajcima. I dalje je na funkciji",
-      "link": "https://www.index.hr/vijesti/clanak/sef-osiguranja-u-hrvatskom-zatvoru-pucao-prema-policajcima-i-dalje-je-na-funkciji/2865707.aspx",
-      "published_utc": "2026-12-07T19:21:00+00:00"
-    },
-    {
-      "source": "Index.hr",
-      "title": "Dina Dogan o Tomaševićevom proračunu: \"Za domjenke ima, za potrebite nema\"",
-      "link": "https://www.index.hr/vijesti/clanak/dina-dogan-o-tomasevicevom-proracunu-za-domjenke-ima-za-potrebite-nema/2865715.aspx",
-      "published_utc": "2026-12-07T19:20:00+00:00"
-    },
-    {
-      "source": "Index.hr Sport",
-      "title": "Zaradio je 13 milijuna eura i osvojio Stanley Cup. Danas je beskućnik",
-      "link": "https://www.index.hr/sport/clanak/zaradio-je-13-milijuna-eura-i-osvojio-stanley-cup-danas-je-beskucnik/2865711.aspx",
-      "published_utc": "2026-12-07T19:20:00+00:00"
-    },
-    {
-      "source": "Index.hr",
-      "title": "Europi prijeti -15, Australiji 45 stupnjeva. Što se događa s vremenom?",
-      "link": "https://www.index.hr/vijesti/clanak/europi-prijeti-15-australiji-45-stupnjeva-sto-se-dogadja-s-vremenom/2865712.aspx",
-      "published_utc": "2026-12-07T19:15:00+00:00"
-    },
-    {
-      "source": "N1 Hrvatska",
-      "title": "Najjači \"Super\" El Niño u povijesti donosi ekstremne kontraste: Balkanu prijeti -15 °C, Australija se prži",
-      "link": "https://n1info.hr/vijesti/super-el-nino-ledi-balkan-prijete-minusi-do--15-c/",
-      "published_utc": "2026-12-07T19:07:13+00:00"
-    },
-    {
-      "source": "Index.hr Sport",
-      "title": "Osvojio prvenstvo s Rijekom, zamalo završio u Hajduku. S 27 godina ide u Indoneziju?",
-      "link": "https://www.index.hr/sport/clanak/osvojio-prvenstvo-s-rijekom-zamalo-zavrsio-u-hajduku-s-27-godina-ide-u-indoneziju/2865703.aspx",
-      "published_utc": "2026-12-07T18:53:00+00:00"
-    },
-    {
-      "source": "Index.hr Sport",
-      "title": "SHNL show ponedjeljkom. Ma može!",
-      "link": "https://www.index.hr/sport/clanak/1800-lokomotiva-stize-na-rujevicu-rijeka-lovi-prekid-crnog-niza/2865575.aspx",
-      "published_utc": "2026-12-07T18:52:00+00:00"
-    },
-    {
-      "source": "Index.hr Sport",
-      "title": "Jontay Porter na oklade uplatio 430 milijuna eura. Tvrdi da je NBA to znala",
-      "link": "https://www.index.hr/sport/clanak/jontay-porter-dozivotno-izbacen-iz-nbaa-tvrdi-da-je-liga-znala-za-njegovo-kladjenje/2865699.aspx",
-      "published_utc": "2026-12-07T18:47:00+00:00"
-    },
-    {
-      "source": "N1 Hrvatska",
-      "title": "Evo kako radikalna desnica želi poniziti Merza i preuzeti vlast u Njemačkoj",
-      "link": "https://n1info.hr/svijet/evo-kako-radikalna-desnica-zeli-poniziti-merza-i-preuzeti-vlast-u-njemackoj/",
-      "published_utc": "2026-12-07T18:44:10+00:00"
-    },
-    {
-      "source": "Index.hr Sport",
-      "title": "Španjolci usporedili broj prekršaja protiv Reala i Barcelone. Razlike su velike",
-      "link": "https://www.index.hr/sport/clanak/mourinho-se-zalio-na-sudjenje-statistika-ogromnu-razliku-izmedju-reala-i-barce/2865678.aspx",
-      "published_utc": "2026-12-07T18:34:00+00:00"
-    },
-    {
-      "source": "N1 Hrvatska",
-      "title": "Odobreno uvrštenje Tommyja na Zagrebačku burzu",
-      "link": "https://n1info.hr/biznis/odobreno-uvrstenje-tommyja-na-zagrebacku-burzu/",
-      "published_utc": "2026-12-07T18:27:52+00:00"
-    },
-    {
-      "source": "Index.hr Sport",
-      "title": "UFC pripremio iznenađenje za borce. Uvodi bonus",
-      "link": "https://www.index.hr/sport/clanak/ufc-uveo-novu-nagradu-dvojici-boraca-podijelit-ce-300-tisuca-dolara/2865687.aspx",
-      "published_utc": "2026-12-07T18:21:00+00:00"
-    },
-    {
-      "source": "N1 Hrvatska",
-      "title": "Kutleša otkrio gdje je planirana misa s Lavom XIV., oglasio se i Tomašević",
-      "link": "https://n1info.hr/vijesti/kutlesa-planirana-misa-s-papom-na-hipodromu/",
-      "published_utc": "2026-12-07T18:12:58+00:00"
-    },
-    {
-      "source": "Google News HR",
-      "title": "Google rolling out big Fitbit Edge December 2026 update - 9to5Google",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0tOGlEQ2FZeW4zak9OUF9lTFltWFhjWWNrVEFvQThrZzk4dzA0QTg0eWtBQUdxMFFVcXFGODNuZ21oY0lWeE9IUW9ubFBsVFA1TkwwSk5sc29fOEZ6RW5xX0ZBZ1hKWlhFbVZCcjRtOA?oc=5",
-      "published_utc": "2026-12-07T18:10:00+00:00"
-    },
-    {
-      "source": "Index.hr Sport",
-      "title": "Modrića pitali o Realovim veznjacima. Nikoga nije spomenuo, ali poslao je poruku",
-      "link": "https://www.index.hr/sport/clanak/modric-o-realovu-veznom-redu-izazov-je-pronaci-ravnotezu/2865673.aspx",
-      "published_utc": "2026-12-07T18:02:00+00:00"
-    },
-    {
-      "source": "N1 Hrvatska",
-      "title": "Što je hipoklorasta kiselina i kako se koristi? Donosimo sve prednosti i nuspojave",
-      "link": "https://n1info.hr/zdravlje/sto-je-hipoklorasta-kiselina-i-kako-se-koristi-donosimo-prednosti-i-nuspojave/",
-      "published_utc": "2026-12-07T17:59:05+00:00"
-    },
-    {
-      "source": "N1 Hrvatska",
-      "title": "U ovom europskom gradu ljudi su živjeli tisućama godina prije izgradnje egipatskih piramida",
-      "link": "https://n1info.hr/magazin/lifestyle/zaboravite-rim-i-atenu-ovaj-balkanski-grad-je-najstariji-u-europi/",
-      "published_utc": "2026-12-07T17:59:03+00:00"
-    },
-    {
-      "source": "Google News HR",
-      "title": "Xbox now lets you sign in with a Google or Apple account - The Verge",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQXJONFpGaG1JYzJWV2prY01sczl5UDFQS1hvV19jSDVkX2oyVlNpTWRIb3dFY1ZKOFM5NHdHVFVZRlAtajAtRjJMa0dVSXdjRnRPV1RpVXQ1ckZXYUJPX2podHQzY0pLNnNMR3lfemRCRlNSYXQ3UE1iVzF6c3pZZ3NzbEkzUQ?oc=5",
-      "published_utc": "2026-12-07T17:57:56+00:00"
-    },
-    {
-      "source": "N1 Hrvatska",
-      "title": "Milanović: \"Ništa Švabo ili Mađar nije dao Hrvatskoj, sve je sagrađeno našim novcem\"",
-      "link": "https://n1info.hr/vijesti/milanovic-u-varazdinu-upozorio-na-manjak-eu-sredstava/",
-      "published_utc": "2026-12-07T17:55:11+00:00"
-    },
-    {
-      "source": "Index.hr Sport",
-      "title": "Pogledajte kako se Plazibat na treningu šaketa s jednim od najboljih boraca",
-      "link": "https://www.index.hr/sport/clanak/pogledajte-kako-se-plazibat-na-treningu-saketa-s-jednim-od-najboljih-boraca/2865660.aspx",
-      "published_utc": "2026-12-07T17:37:00+00:00"
-    },
-    {
-      "source": "N1 Hrvatska",
-      "title": "Ana Kapetanović otkrila zašto putnici nisu evakuirani iz aviona: \"I sama sam bila u jednom od njih\"",
-      "link": "https://n1info.hr/vijesti/ana-kapetanovic-dojave-o-bombi-zracna-luka-07122026/",
-      "published_utc": "2026-12-07T17:27:26+00:00"
-    },
-    {
-      "source": "Index.hr Sport",
-      "title": "Poginuo bivši nogometaš Crvene zvezde. Trenirao je djecu kraj Vukovara",
-      "link": "https://www.index.hr/sport/clanak/poginuo-bivsi-nogometas-crvene-zvezde-trenirao-je-djecu-u-negoslavcima/2865661.aspx",
-      "published_utc": "2026-12-07T17:26:00+00:00"
-    },
-    {
-      "source": "Index.hr Sport",
-      "title": "\"22 igrača, dvije klupe, svi na stadionu i ispred TV-a. I nitko nije vidio crveni\"",
-      "link": "https://www.index.hr/sport/clanak/var-suci-utapaju-glavne-suce-godinama-su-dokazivali-da-nemaju-pojma/2865655.aspx",
-      "published_utc": "2026-12-07T17:14:00+00:00"
-    },
-    {
-      "source": "N1 Hrvatska",
-      "title": "Teolog za N1 komentirao dolazak pape: \"Svatko će se pokušati uslikati s njim i bar se malo okrznuti o rimokatoličku karizmu\"",
-      "link": "https://n1info.hr/vijesti/dalibor-milas-papa-u-hrvatskoj-07122026/",
-      "published_utc": "2026-12-07T17:08:35+00:00"
-    },
-    {
-      "source": "Google News HR",
-      "title": "Ranking all 42 college football bowl games for 2026-27: CFP matchups shine along with Gator, Alamo, more - CBS Sports",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeklKXzgyaWs3bDJsVEZJVkthY3VoU0x6azRxdGhIb1ZVa1loSUdVajFqV2Zia2VWd3UxVVJDd2FJTXlqS0pUNjR3REFmQkJDZTA3Vkh3T01seFZfbmNoT1RNYmNFN3VONjNQaW1CaHJMZ1IzMERicWYzMnBUMHhiRVRUNThHYWJGQUVWOTB2TkNQRGp4Q0RXdXpEcFJkbkNleE9yV1owbEMwOEdZV2E0WTlyUmFmaC1R?oc=5",
-      "published_utc": "2026-12-07T17:07:00+00:00"
-    },
-    {
-      "source": "Index.hr Sport",
-      "title": "VIDEO Ultrasi Seville i Malage potukli se palicama i bakljama. Ima ozlijeđenih",
-      "link": "https://www.index.hr/sport/clanak/video-ultrasi-seville-i-malage-potukli-se-palicama-i-bakljama-ima-ozlijedjenih/2865647.aspx",
-      "published_utc": "2026-12-07T17:04:00+00:00"
-    },
-    {
-      "source": "N1 Hrvatska",
-      "title": "Saborski Odbor za Ustav dobio prijavu protiv Josipa Dabre: \"Etički kodeks ne smije biti mrtvo slovo na papiru\"",
-      "link": "https://n1info.hr/vijesti/saborski-odbor-za-ustav-dobio-prijavu-protiv-josipa-dabre-eticki-kodeks-ne-smije-biti-mrtvo-slovo-na-papiru/",
-      "published_utc": "2026-12-07T16:50:41+00:00"
-    },
-    {
-      "source": "N1 Hrvatska",
-      "title": "Kovačić: Ili je položen ispit bio uvjet, pa ga nije ispunila, ili nije, pa je Ministarstvo krivo opisalo oglas",
-      "link": "https://n1info.hr/vijesti/kovacic-kritizira-zaposljavanje-barac-leko-u-ministarstvu/",
-      "published_utc": "2026-12-07T16:49:12+00:00"
-    },
-    {
-      "source": "Google News HR",
-      "title": "Kindle books are getting their own version of a director’s commentary with ‘Author Notes’ - TechCrunch",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNFBDS1haWi1jcmQzYzhxcmhOUXhXRmNhWHBrMVdFQVBpUG5Dd0J6b2s4SG5ZV25hVU9RRV9JeVUzaF84aDg0dXpxaVQ4aE5NOXlsNFl5THQ5TzlwSW9XRnBDNE5abUt4VFFUNUZobE5NLU5IYk1JMjJSWVRyeXV0UGZ3U0M3SjdYdWlveHZsWVBpcGY5NHhfY1dPQUNNNl9VSkJybjUtYkJueVhUcjRKaGVQV2N2Smh0V1AzaVdR?oc=5",
-      "published_utc": "2026-12-07T16:46:51+00:00"
-    },
-    {
-      "source": "Index.hr Sport",
-      "title": "Ibra kao kriminalac. Prve fotke s MobLanda",
-      "link": "https://www.index.hr/sport/clanak/objavljene-prve-fotografije-ibrahimovica-u-ulozi-kriminalca-glumi-u-moblandu/2865644.aspx",
-      "published_utc": "2026-12-07T16:45:00+00:00"
-    },
-    {
-      "source": "Index.hr Sport",
-      "title": "Drama u bazenu. Američki vaterpolski olimpijac na nosilima odnesen usred finala",
-      "link": "https://www.index.hr/sport/clanak/drama-u-bazenu-americki-vaterpolski-olimpijac-na-nosilima-odnesen-usred-finala/2865640.aspx",
-      "published_utc": "2026-12-07T16:45:00+00:00"
-    },
-    {
-      "source": "Google News HR",
-      "title": "Apple’s AirPods 5 skipped out on Black Friday. Now they’re $40 off for the first time - CNN",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9pRjVoMGwwcEx1eTYxTHA0QldlMHhTdkZsSWN4YnVCSXpoTnRiVFo4UHlkSV9TaE9oSHZsLW9WRE96VkNnYVVMT2RpdkRScXJTQWhNV1VKQmFxaTYzUnVhYkUxWkgzTnBxNjh1dzM0UTJKMDFwSmhaQm1nbS1Xdw?oc=5",
-      "published_utc": "2026-12-07T16:35:00+00:00"
-    },
-    {
-      "source": "N1 Hrvatska",
-      "title": "Herman ponovno traži niže stope poreza na dohodak u Zagrebu: \"Gradonačelnik opet vadi stare kosture iz ormara\"",
-      "link": "https://n1info.hr/vijesti/herman-ponovno-trazi-nize-stope-poreza-na-dohodak-u-zagrebu-gradonacelnik-opet-vadi-stare-kosture-iz-ormara/",
-      "published_utc": "2026-12-07T16:32:28+00:00"
-    },
-    {
-      "source": "N1 Hrvatska",
-      "title": "Miro Kovač o dolasku Pape: Bit će to jedan okvir koji osuđuje na suradnju Vlade i Pantovčaka",
-      "link": "https://n1info.hr/vijesti/miro-kovac-o-dolasku-pape-bit-ce-to-jedan-okvir-koji-osudjuje-na-suradnju-vlade-i-pantovcaka/",
-      "published_utc": "2026-12-07T16:13:00+00:00"
-    },
-    {
-      "source": "N1 Hrvatska",
-      "title": "Roman Jurice Pavičića \"Usta puna mora\" dobio Specijalno priznanje \"Thrillerfesta\"",
-      "link": "https://n1info.hr/magazin/kultura/roman-jurice-pavicica-usta-puna-mora-dobio-specijalno-priznanje-thrillerfesta/",
-      "published_utc": "2026-12-07T16:11:06+00:00"
-    },
-    {
-      "source": "Google News HR",
-      "title": "State Attorneys General Are Looking Into Apple Watch’s Always Listening AI Features - 404 Media",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbG41TWwxWHZUQk5YTjR3ajFDUHVKMV9PaDJTUWlRUXZ6X3ZJdVloSVd3bTJJYzl2RmlYRFhzeVdVWTNhQmk3VnJoVlNZVy1RbWViWmZrYjZnM25oWkkwbTB4MDJCSGVCMlp6dXhlWmR2OUtTcEE3NXhTVFlYNEVwYXc1X2h2UG1jMDJjTmtEcE9lbTlyYUtJdjM4VjRHY0RDd3VqTGZhSmt0UFU?oc=5",
-      "published_utc": "2026-12-07T15:51:45+00:00"
-    },
-    {
-      "source": "N1 Hrvatska",
-      "title": "Plenković: Ispitat ću zašto ministar odbija izdati dozvolu za spomen-park za Aleksandru Zec",
-      "link": "https://n1info.hr/vijesti/plenkovic-ispitat-cu-zasto-ministar-odbija-izdati-dozvolu-za-spomen-park-za-aleksandru-zec/",
-      "published_utc": "2026-12-07T15:44:23+00:00"
-    },
-    {
-      "source": "N1 Hrvatska",
-      "title": "Plinovod od Krka prema BiH i dalje bez provedbenog ugovora: Bekan tvrdi da novac nije problem, ali EU ne da staru dokumentaciju",
-      "link": "https://n1info.hr/regija/juzna-interkonekcija-nije-ugroena-tvrdi-sef-aafs-a/",
-      "published_utc": "2026-12-07T15:39:02+00:00"
-    },
-    {
-      "source": "N1 Hrvatska",
-      "title": "Aleksandra Zec imala je 12 godina. Njezino ubojstvo i 35 godina poslije izaziva političke rasprave",
-      "link": "https://n1info.hr/vijesti/aleksandra-zec-imala-je-12-godina-njezino-ubojstvo-i-35-godina-poslije-izaziva-politicke-rasprave/",
-      "published_utc": "2026-12-07T15:21:46+00:00"
-    },
-    {
-      "source": "N1 Hrvatska",
-      "title": "VIDEO / Pitali smo građane o dolasku Pape u Hrvatsku: \"Najbolje što smo čuli danas\"",
-      "link": "https://n1info.hr/vijesti/video-pitali-smo-gradjane-o-dolasku-pape-u-hrvatsku-najbolje-sto-smo-culi-danas/",
-      "published_utc": "2026-12-07T15:19:18+00:00"
-    },
-    {
-      "source": "N1 Hrvatska",
-      "title": "Nolanova \"Odiseja\" predvodi listu nominacija za Zlatni globus",
-      "link": "https://n1info.hr/magazin/showbiz/nolanova-odiseja-predvodi-listu-nominacija-za-zlatni-globus/",
-      "published_utc": "2026-12-07T15:11:02+00:00"
-    },
-    {
-      "source": "N1 Hrvatska",
-      "title": "Grmoja: U svijetu prepunom sukoba, dolazak pape Lava XIV. u Hrvatsku je ljekovit",
-      "link": "https://n1info.hr/vijesti/grmoja-u-svijetu-prepunom-sukoba-dolazak-pape-lava-xiv-u-hrvatsku-je-ljekovit/",
-      "published_utc": "2026-12-07T14:32:19+00:00"
-    },
-    {
-      "source": "Index.hr",
-      "title": "Mamićev bratić: Zdravko je došao sa sucem i rekao \"Braco pričuvaj papriku\"",
-      "link": "https://www.index.hr/vijesti/clanak/mamicev-bratic-zdravko-je-dosao-sa-sucem-i-rekao-braco-pricuvaj-papriku/2865568.aspx",
-      "published_utc": "2026-12-07T14:30:00+00:00"
-    },
-    {
-      "source": "Tportal",
-      "title": "Stoji svega nekoliko eura, a mogao bi vam spasiti život: Svaki vozač trebao bi znati za ovaj predmet",
-      "link": "https://www.tportal.hr/autozona/clanak/stoji-svega-nekoliko-eura-a-mogao-bi-vam-spasiti-zivot-svaki-vozac-trebao-bi-znati-za-ovaj-predmet-20261207",
-      "published_utc": "2026-12-07T14:27:00+00:00"
-    },
-    {
-      "source": "Tportal",
-      "title": "Veliko priznanje za Niku Kovača stiglo od jednog od najboljih Nijemaca svih vremena",
-      "link": "https://www.tportal.hr/sport/clanak/veliko-priznanje-za-niku-kovaca-stiglo-od-jednog-od-najboljih-nijemaca-svih-vremena-20261207",
-      "published_utc": "2026-12-07T14:26:00+00:00"
-    },
-    {
-      "source": "Tportal",
-      "title": "HNK Split lani ostvario manjak od 1,3 milijuna eura",
-      "link": "https://www.tportal.hr/kultura/clanak/hnk-split-lani-ostvario-manjak-od-1-3-milijuna-eura-20261207",
-      "published_utc": "2026-12-07T14:23:00+00:00"
-    },
-    {
-      "source": "Index.hr Sport",
-      "title": "Hrvatska protiv Nizozemske za drugi krug Eura. Bule: Idemo po pobjedu",
-      "link": "https://www.index.hr/sport/clanak/hrvatska-protiv-nizozemske-za-drugi-krug-eura-iva-bule-idemo-po-pobjedu/2865574.aspx",
-      "published_utc": "2026-12-07T14:21:00+00:00"
-    },
-    {
-      "source": "Index.hr",
-      "title": "Mladići iz RH i Srbije seksualno napali ženu u Valenciji. Muškarac je branio, umro je",
-      "link": "https://www.index.hr/vijesti/clanak/mladici-iz-hrvatske-i-srbije-seksualno-napali-zenu-muskarac-je-branio-pa-ubijen/2865572.aspx",
-      "published_utc": "2026-12-07T14:20:00+00:00"
-    },
-    {
-      "source": "Tportal",
-      "title": "Nova dojava o bombi na zagrebačkom aerodromu",
-      "link": "https://www.tportal.hr/vijesti/clanak/nova-dojava-o-bombi-na-zagrebackom-aerodromu-20261207",
-      "published_utc": "2026-12-07T14:18:00+00:00"
-    },
-    {
-      "source": "Index.hr Sport",
-      "title": "Novi postupak protiv Manchester Cityja. Čelnicima prijeti izbacivanje iz nogometa",
-      "link": "https://www.index.hr/sport/clanak/novi-postupak-protiv-manchester-cityja-celnicima-prijeti-izbacivanje-iz-nogometa/2865561.aspx",
-      "published_utc": "2026-12-07T14:17:00+00:00"
-    },
-    {
-      "source": "Tportal",
-      "title": "Stižu novi poticaji za solarne elektrane: Evo tko može dobiti novac i kada kreću prijave",
-      "link": "https://www.tportal.hr/biznis/clanak/stizu-novi-poticaji-za-solarne-elektrane-evo-tko-moze-dobiti-novac-i-kada-krecu-prijave-20261207",
-      "published_utc": "2026-12-07T14:15:00+00:00"
-    },
-    {
-      "source": "Tportal",
-      "title": "Talijani lansirali veliku vijest: Tudor bi mogao preuzeti velikana",
-      "link": "https://www.tportal.hr/sport/clanak/talijani-lansirali-veliku-vijest-tudor-bi-mogao-preuzeti-velikana-20261207",
-      "published_utc": "2026-12-07T14:10:00+00:00"
-    },
-    {
-      "source": "Index.hr",
-      "title": "U Buzetu se gradi 15 POS-ovih stanova. Objavljena cijena kvadrata",
-      "link": "https://www.index.hr/vijesti/clanak/u-buzetu-se-gradi-15-posovih-stanova-objavljena-cijena-kvadrata/2865570.aspx",
-      "published_utc": "2026-12-07T14:09:00+00:00"
-    },
-    {
-      "source": "Index.hr",
-      "title": "Burnham uoči susreta sa Zelenskim: \"Nitko ne želi rat na našem kontinentu\"",
-      "link": "https://www.index.hr/vijesti/clanak/burnham-uoci-susreta-sa-zelenskim-nitko-ne-zeli-rat-na-nasem-kontinentu/2865556.aspx",
-      "published_utc": "2026-12-07T14:09:00+00:00"
-    },
-    {
-      "source": "Tportal",
-      "title": "Kako se finale približava, borba za imunitet postaje sve napetija: Mario Mihelj vodi novi ciklus",
-      "link": "https://www.tportal.hr/showtime/clanak/kako-se-finale-priblizava-borba-za-imunitet-postaje-sve-napetija-mario-mihelj-vodi-novi-ciklus-20261207",
-      "published_utc": "2026-12-07T14:08:00+00:00"
-    },
-    {
-      "source": "Tportal",
-      "title": "Anušić upozorio na globalne prijetnje: 'Hrvatska više nikada ne smije biti slaba i nespremna'",
-      "link": "https://www.tportal.hr/vijesti/clanak/anusic-upozorio-na-globalne-prijetnje-hrvatska-vise-nikada-ne-smije-biti-slaba-i-nespremna-20261207",
-      "published_utc": "2026-12-07T14:08:00+00:00"
-    },
-    {
-      "source": "N1 Hrvatska",
-      "title": "Tomašević najavio poskupljenje javnih usluga",
-      "link": "https://n1info.hr/vijesti/tomasevic-poskupljenje-javnih-usluga-zbog-manjeg-proracuna/",
-      "published_utc": "2026-12-07T14:04:46+00:00"
-    },
-    {
-      "source": "Index.hr",
-      "title": "Grmoja: Dolazak pape u Hrvatsku je ljekovit",
-      "link": "https://www.index.hr/vijesti/clanak/grmoja-dolazak-pape-u-hrvatsku-je-ljekovit/2865563.aspx",
-      "published_utc": "2026-12-07T14:04:00+00:00"
-    },
-    {
-      "source": "Tportal",
-      "title": "Koliko će Hrvatsku stajati dolazak pape i tko će to platiti?",
-      "link": "https://www.tportal.hr/vijesti/clanak/koliko-ce-hrvatsku-stajati-dolazak-pape-i-tko-ce-to-platiti-foto-20261207",
-      "published_utc": "2026-12-07T14:03:00+00:00"
-    },
-    {
-      "source": "Google News HR",
-      "title": "Tornado injures at least 25 in Arkansas as dangerous storm system pushes south - NBC News",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPM3Y4UkZVVDdOSV9SVWFwaUEzbFgtOTE4Mm9ES3ZQS0k0cUIzaXRUUHBRbWNqcjEtSjJuOW9ldS1Jb1czRGZCcDR6ZUdmQUdTNjYzY0tJNk5heXdscFlxRU81N2ZzZnhZTk1OUC04dHY5ZWJqRlpLV09xSkFKX0tvbEx3alJnZ3c3WlQ1TkFzNFRSVjZiY1pBOU9XcHcyeEdoU25CNHFSRGRqVEd4Wl9sQzNsTTd1LTNCQXkzbWxXdw?oc=5",
-      "published_utc": "2026-12-07T14:02:46+00:00"
-    },
-    {
-      "source": "Index.hr Sport",
-      "title": "Bezos postaje suvlasnik Liverpoola. Platit će 2.4 milijarde eura",
-      "link": "https://www.index.hr/sport/clanak/bezos-postaje-suvlasnik-liverpoola-platit-ce-24-milijarde-eura/2865555.aspx",
-      "published_utc": "2026-12-07T14:00:00+00:00"
-    },
-    {
-      "source": "Tportal",
-      "title": "Stigle nominacije za Zlatne globuse: Donosimo cijeli popis",
-      "link": "https://www.tportal.hr/kultura/clanak/stigle-nominacije-za-zlatne-globuse-donosimo-cijeli-popis-20261207",
-      "published_utc": "2026-12-07T14:00:00+00:00"
-    },
-    {
-      "source": "Google News HR",
-      "title": "Google Photos Recap 2026 rolling out on Android & iOS - 9to5Google",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5meGFSZ2tENzFJdDF1Zl91ZUpBbXljVXE3X05leUZjRlcycU9XQm5ZcXNfMjZEc3VmSkdfa0c2ZGMxdlM4TVBtUEdoWDdTNXNVUmV5amstaVI4UGF2R0w0d1MyYkpRNVVMMHpj?oc=5",
-      "published_utc": "2026-12-07T14:00:00+00:00"
-    },
-    {
-      "source": "N1 Hrvatska",
-      "title": "Ovo su nove cijene goriva!",
-      "link": "https://n1info.hr/vijesti/ovo-su-nove-cijene-goriva7122026/",
-      "published_utc": "2026-12-07T13:59:52+00:00"
-    },
-    {
-      "source": "Index.hr",
-      "title": "Benčić: Policijski dužnosnik odavao je informacije HDZ-u, sustav je kompromitiran",
-      "link": "https://www.index.hr/vijesti/clanak/bencic-policijski-duznosnik-odavao-je-informacije-hdzu-sustav-je-kompromitiran/2865560.aspx",
-      "published_utc": "2026-12-07T13:58:00+00:00"
-    },
-    {
-      "source": "Tportal",
-      "title": "Ovo su nove cijene goriva",
-      "link": "https://www.tportal.hr/vijesti/clanak/ovo-su-nove-cijene-goriva-20261207",
-      "published_utc": "2026-12-07T13:58:00+00:00"
-    },
-    {
-      "source": "Index.hr",
-      "title": "Ovo su nove cijene goriva",
-      "link": "https://www.index.hr/vijesti/clanak/ovo-su-nove-cijene-goriva/2865559.aspx",
-      "published_utc": "2026-12-07T13:57:00+00:00"
-    },
-    {
-      "source": "Index.hr Sport",
-      "title": "Jedan od najvećih skijaša svih vremena vraća se u subotu na Svjetski kup",
-      "link": "https://www.index.hr/sport/clanak/jedan-od-najvecih-skijasa-svih-vremena-vraca-se-u-subotu-na-svjetski-kup/2865553.aspx",
-      "published_utc": "2026-12-07T13:54:00+00:00"
-    },
-    {
-      "source": "Index.hr",
-      "title": "Fukuyama: Mirovinski sustavi su neodrživi, mladi plaćaju cijenu",
-      "link": "https://www.index.hr/vijesti/clanak/fukuyama-mirovinski-sustavi-su-neodrzivi-mladi-placaju-cijenu/2865557.aspx",
-      "published_utc": "2026-12-07T13:51:08+00:00"
-    },
-    {
-      "source": "Index.hr",
-      "title": "Anušić: Hrvatska više nikada ne smije biti slaba i nespremna",
-      "link": "https://www.index.hr/vijesti/clanak/anusic-hrvatska-vise-nikada-ne-smije-biti-slaba-i-nespremna/2865554.aspx",
-      "published_utc": "2026-12-07T13:49:00+00:00"
-    },
-    {
-      "source": "Index.hr",
-      "title": "Srbin optužen za silovanje 19 godina bio u bijegu. Koristio je lažne hrvatske isprave",
-      "link": "https://www.index.hr/vijesti/clanak/srbin-optuzen-za-silovanje-19-godina-bio-u-bijegu-koristio-je-lazne-hrvatske-isprave/2865552.aspx",
-      "published_utc": "2026-12-07T13:47:00+00:00"
-    },
-    {
-      "source": "N1 Hrvatska",
-      "title": "Evo kako brže ugrijati motor vozila zimi",
-      "link": "https://n1info.hr/magazin/auto/evo-kako-brze-ugrijati-motor-vozila-zimi/",
-      "published_utc": "2026-12-07T13:46:06+00:00"
-    },
-    {
-      "source": "Index.hr",
-      "title": "Policija pregledala bus koji je trebao voziti djecu na izlet. Odmah mu skinuli tablice",
-      "link": "https://www.index.hr/vijesti/clanak/policija-pregledala-bus-koji-je-trebao-voziti-djecu-na-izlet-odmah-su-mu-skinuli-tablice/2865543.aspx",
-      "published_utc": "2026-12-07T13:46:00+00:00"
-    },
-    {
-      "source": "Index.hr Sport",
-      "title": "Ivan Leko u velikoj krizi: Na papiru nemamo nikakve šanse protiv Napolija",
-      "link": "https://www.index.hr/sport/clanak/ivan-leko-u-velikoj-krizi-na-papiru-nemamo-nikakve-sanse-protiv-napolija/2865545.aspx",
-      "published_utc": "2026-12-07T13:46:00+00:00"
-    },
-    {
-      "source": "Index.hr Sport",
-      "title": "Musiala se srušio i tijekom SP-a: \"Dogovorili smo se da ćemo šutjeti\"",
-      "link": "https://www.index.hr/sport/clanak/musiala-se-srusio-i-tijekom-spa-dogovorili-smo-se-da-cemo-sutjeti/2865550.aspx",
-      "published_utc": "2026-12-07T13:44:00+00:00"
-    },
-    {
-      "source": "Tportal",
-      "title": "Hrvat s bogatim kriminalnim dosjeom uhićen na Floridi, čeka ga deportacija",
-      "link": "https://www.tportal.hr/vijesti/clanak/hrvat-s-bogatim-kriminalnim-dosjeom-uhicen-na-floridi-ceka-ga-deportacija-20261207",
-      "published_utc": "2026-12-07T13:44:00+00:00"
-    },
-    {
-      "source": "Tportal",
-      "title": "VIDEO Muškarac ošamario francuskog milijardera pred sudnicom: 'Ti si lopov!'",
-      "link": "https://www.tportal.hr/vijesti/clanak/muskarac-osamario-francuskog-milijardera-pred-sudnicom-ti-si-lopov-20261207",
-      "published_utc": "2026-12-07T13:44:00+00:00"
-    },
-    {
-      "source": "Index.hr",
-      "title": "Biskupi pozvali vjernike iz Hrvatske i BiH na susret s papom",
-      "link": "https://www.index.hr/vijesti/clanak/biskupi-pozvali-vjernike-iz-hrvatske-i-bih-na-susret-s-papom/2865548.aspx",
-      "published_utc": "2026-12-07T13:43:00+00:00"
-    },
-    {
-      "source": "Tportal",
-      "title": "Objavljene nominacije za Zlatne globuse, jedan filmski spektakl uvjerljivo dominira",
-      "link": "https://www.tportal.hr/kultura/clanak/objavljene-nominacije-za-zlatne-globuse-jedan-filmski-spektakl-uvjerljivo-dominira-20261207",
-      "published_utc": "2026-12-07T13:42:00+00:00"
-    },
-    {
-      "source": "Tportal",
-      "title": "Potpisan novi Kolektivni ugovor u Krašu",
-      "link": "https://www.tportal.hr/biznis/clanak/potpisan-novi-kolektivni-ugovor-u-krasu-20261207",
-      "published_utc": "2026-12-07T13:41:00+00:00"
-    },
-    {
-      "source": "Google News HR",
-      "title": "Behind Eisenkot: The men on whom Israel’s next government depends - Al Jazeera",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVWlZRUpCZVNqaDNpVVRMbmljc2c3NnJtQ1JZUFllTGIwZXRXU3JpaTVTc2hHNkhQWUpFXzlSWU50TnJ1d3AtQlllSm5HS0I2UFlzYjNOcUJfcU1oWFcybVNwbUtBMmk2cmpIM1lnOTQ1SUw5cDdTbGdTYVBvTjZ0YndxMjBDUnNjUjhlbmRkUmhzamdkZ2hRRjRuYTZfM202dHk2bE9QU1hBWUxrZmJHQXMtYnDSAboBQVVfeXFMT3FMemEzai01RFFhQ0Y5WE5MU1EyaHhobHREZFRWNV93QU1MV1pkeDdWZ0JwczNseVptY3BkNEZ4S0lTTHdQb2pJWFg4N2xfTTRKWW5ESXhOaG1OV052M1ZINFpfZ3lzNVFOU2them9JTllXNk5UZVF2bHVueHNieEhWVTR0TjY1SGx0bWJBUXZDbzNpNWNJRnJfZi04YWZEczE1RXBLbUgyWWpEMXhPUW0zQ2cxTk1XQ01R?oc=5",
-      "published_utc": "2026-12-07T13:40:51+00:00"
-    },
-    {
-      "source": "N1 Hrvatska",
-      "title": "Fukuyama u Zagrebu: \"Fiskalne politike zapadnih država ozbiljno su opteretile mlade\"",
-      "link": "https://n1info.hr/vijesti/fukuyama-fiskalne-politike-opterecuju-mladje-generacije/",
-      "published_utc": "2026-12-07T13:40:00+00:00"
-    },
-    {
-      "source": "Index.hr",
-      "title": "Kosovo od EU-a traži status kandidata nakon četiri godine čekanja",
-      "link": "https://www.index.hr/vijesti/clanak/kosovo-od-eua-trazi-status-kandidata-nakon-cetiri-godine-cekanja/2865542.aspx",
-      "published_utc": "2026-12-07T13:36:00+00:00"
-    },
-    {
-      "source": "Tportal",
-      "title": "Hrvatska poduzeća sve više koriste umjetnu inteligenciju, ali muči ih jedan problem",
-      "link": "https://www.tportal.hr/tehno/clanak/hrvatska-poduzeca-sve-vise-koriste-umjetnu-inteligenciju-ali-muci-ih-jedan-problem-20261207",
-      "published_utc": "2026-12-07T13:36:00+00:00"
-    },
-    {
-      "source": "Tportal",
-      "title": "Valentino Rossi želio je impresionirati djevojku: Ono što je napravio s Audijem pamtit će cijeli život",
-      "link": "https://www.tportal.hr/autozona/clanak/valentino-rossi-zelio-je-impresionirati-djevojku-ono-sto-je-napravio-s-audijem-pamtit-ce-cijeli-zivot-20261207",
-      "published_utc": "2026-12-07T13:36:00+00:00"
-    },
-    {
-      "source": "Tportal",
-      "title": "Nitko u Hrvatskoj i Europi ne želi graditi brod za Ministarstvo ribarstva",
-      "link": "https://www.tportal.hr/vijesti/clanak/nitko-u-hrvatskoj-i-europi-ne-zeli-graditi-brod-za-ministarstvo-ribarstva-20261207",
-      "published_utc": "2026-12-07T13:33:00+00:00"
-    },
-    {
-      "source": "Google News HR",
-      "title": "Golden Globe Nominations 2027 List -- Live Updates - Deadline",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9aMWZTTXVwRDlHeVA2NWlobC1tLUNHWXZZVlJqN3ZEc1p5dVhzd2VWSnFVOUR6T2d2a25ZRnEtSnh6UjRlbEV2Y0pDcnNQRmhIdlhrWmhPYzU4alZwajMzRi14LU9zYWhuYnV0M1l5SQ?oc=5",
-      "published_utc": "2026-12-07T13:32:00+00:00"
-    },
-    {
-      "source": "Index.hr",
-      "title": "Papa stiže u Hrvatsku. Koliko bi to moglo koštati?",
-      "link": "https://www.index.hr/vijesti/clanak/papa-stize-u-hrvatsku-koliko-bi-to-moglo-kostati/2865537.aspx",
-      "published_utc": "2026-12-07T13:31:00+00:00"
-    },
-    {
-      "source": "Tportal",
-      "title": "Tudor pred povratkom u Serie A? Talijani otkrili da preuzima velikana",
-      "link": "https://www.tportal.hr/sport/clanak/tudor-pred-povratkom-u-serie-a-talijani-otkrili-da-preuzima-velikana-20261207",
-      "published_utc": "2026-12-07T13:31:00+00:00"
-    },
-    {
-      "source": "Tportal",
-      "title": "Osjećate se tromo i bezvoljno? Evo jednostavnih načina kako ove zime vratiti energiju i dobro raspoloženje",
-      "link": "https://www.tportal.hr/lifestyle/clanak/osjecate-se-tromo-i-bezvoljno-evo-jednostavnih-nacina-kako-ove-zime-vratiti-energiju-i-dobro-raspolozenje-20261207",
-      "published_utc": "2026-12-07T13:31:00+00:00"
-    },
-    {
-      "source": "Google News HR",
-      "title": "Tesla Ends Talks to Combine With SpaceX, Unable to Agree Terms (TSLA) - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVlhBMHh5ZXN4aTI5SEZMVTNLTnUtSENJSkVURHJPQmZoaTUySFdoT3BkMjRIWGFaNi1jMDhvNFJMOWk0dWNqdEMwN29UOVQtRmo5b1JOUlRpWWd2UEY4ZndPSFdxcXZ3UDkxd3dYdmFpQ0RQVU04NjFsZE5wcE8yeE9YUFhhcEgxdTF1NDFvMVVuNVd4RDVBN25wX2lMenRodnB4eC1uWUVSWjlQaWJSNF9R?oc=5",
-      "published_utc": "2026-12-07T13:26:27+00:00"
-    },
-    {
-      "source": "Index.hr",
-      "title": "Albanija traži međunarodnu istragu napada na ruske brodove u Libiji",
-      "link": "https://www.index.hr/vijesti/clanak/albanija-trazi-medjunarodnu-istragu-napada-na-ruske-brodove-u-libiji/2865534.aspx",
-      "published_utc": "2026-12-07T13:21:00+00:00"
-    },
-    {
-      "source": "N1 Hrvatska",
-      "title": "Miro Kovač o dolasku Pape: Bit će to jedan okvir koji osuđuje na suradnju Vlade i Pantovčaka",
-      "link": "https://n1info.hr/video/n1-studio-uzivo/miro-kovac-o-dolasku-pape-bit-ce-to-jedan-okvir-koji-osudjuje-na-suradnju-vlade-i-pantovcaka7122026/",
-      "published_utc": "2026-12-07T13:20:11+00:00"
-    },
-    {
-      "source": "Index.hr",
-      "title": "FOTO Francuski milijarder došao na sud pa dobio šamar",
-      "link": "https://www.index.hr/vijesti/clanak/foto-francuski-milijarder-dosao-na-sud-pa-dobio-samar/2865540.aspx",
-      "published_utc": "2026-12-07T13:19:14+00:00"
-    },
-    {
-      "source": "Index.hr",
-      "title": "Svaka četvrta firma u Hrvatskoj koristi AI, a najviše ga koriste one velike",
-      "link": "https://www.index.hr/vijesti/clanak/svaka-cetvrta-firma-u-hrvatskoj-koristi-ai-a-najvise-ga-koriste-one-velike/2865536.aspx",
-      "published_utc": "2026-12-07T13:17:00+00:00"
-    },
-    {
-      "source": "Index.hr Sport",
-      "title": "Dinamo je u Francuskoj posljednji put pobijedio dok je igrao jugoslavensku ligu",
-      "link": "https://www.index.hr/sport/clanak/dinamo-je-u-francuskoj-posljednji-put-pobijedio-dok-je-igrao-jugoslavensku-ligu/2865527.aspx",
-      "published_utc": "2026-12-07T13:17:00+00:00"
-    },
-    {
-      "source": "N1 Hrvatska",
-      "title": "Benčić: Čuli smo da je Kučina dilao informacije HDZ-u. To znači da imamo ozbiljnu kompromitaciju sustava",
-      "link": "https://n1info.hr/vijesti/bencic-culi-smo-da-je-kucina-dilao-informacije-hdz-u-to-znaci-da-imamo-ozbiljnu-kompromitaciju-sustava/",
-      "published_utc": "2026-12-07T13:15:43+00:00"
-    },
-    {
-      "source": "N1 Hrvatska",
-      "title": "Poznato tko sve ide na Doru: Ovo je popis izvođača",
-      "link": "https://n1info.hr/magazin/showbiz/poznato-tko-sve-ide-na-doru/",
-      "published_utc": "2026-12-07T13:14:37+00:00"
-    },
-    {
-      "source": "Google News HR",
-      "title": "One of last surviving second world war Navajo code talkers dies aged (about) 101 - The Guardian",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdGRFTmFSaFd1bXg0Q3BFUUJQZDd3MlBIbGlEZmFTV2FOMGcxMDNaSndMdU92WVA4RThSTW8xbXpuczZBd3UzSE4xQkNsQXp2RUdXNHh6Unh2dnRnMmhkNGJGV3lnOFdjeDF4djh3MmdydDNPZjFJYWtTUVZ1SHhOR1gyYTRaS2pKdThSdy00MUtNci1WTGd0NUJ5TzdLbUpMdkE?oc=5",
-      "published_utc": "2026-12-07T13:11:00+00:00"
-    },
-    {
-      "source": "Index.hr Sport",
-      "title": "Talijani: Allegri je bivši, Tudor je prvi kandidat za naslijediti ga",
-      "link": "https://www.index.hr/sport/clanak/talijani-allegri-je-bivsi-tudor-je-prvi-kandidat-za-klupu-napolija/2865529.aspx",
-      "published_utc": "2026-12-07T13:10:00+00:00"
-    },
-    {
-      "source": "Index.hr",
-      "title": "Orešković: Dobro došli u državu u kojoj je na vlasti brak između korupcije i fašizma",
-      "link": "https://www.index.hr/vijesti/clanak/oreskovic-dobro-dosli-u-drzavu-u-kojoj-je-na-vlasti-brak-izmedju-korupcije-i-fasizma/2865516.aspx",
-      "published_utc": "2026-12-07T13:08:00+00:00"
-    },
-    {
-      "source": "Index.hr",
-      "title": "Crnogorski zastupnici predložili rezoluciju o razgraničenju s Hrvatskom",
-      "link": "https://www.index.hr/vijesti/clanak/crnogorski-zastupnici-predlozili-rezoluciju-o-razgranicenju-s-hrvatskom/2865531.aspx",
-      "published_utc": "2026-12-07T13:07:00+00:00"
-    },
-    {
-      "source": "Index.hr Sport",
-      "title": "Jesu li suci stvarno pogurali Dinamo?",
-      "link": "https://www.index.hr/sport/clanak/jesu-li-suci-stvarno-pogurali-dinamo/2865523.aspx",
-      "published_utc": "2026-12-07T13:04:00+00:00"
-    },
-    {
-      "source": "N1 Hrvatska",
-      "title": "Korona se ponovno širi: Ima je više nego gripe",
-      "link": "https://n1info.hr/vijesti/korona-se-ponovno-siri-ima-je-vise-nego-gripe/",
-      "published_utc": "2026-12-07T13:01:53+00:00"
-    },
-    {
-      "source": "N1 Hrvatska",
-      "title": "Butkovića pitali o prijenosu Pavelićevih posmrtnih ostataka: \"Ne biste mene s time, molim vas\"",
-      "link": "https://n1info.hr/vijesti/oleg-butkovic-zatvaranje-zagrebacke-zracne-luke-turkish-airlines/",
-      "published_utc": "2026-12-07T12:58:03+00:00"
-    },
-    {
-      "source": "Index.hr",
-      "title": "Studenti ne ponavljaju stare greške. Otkantali su žetončiće i režimske medije",
-      "link": "https://www.index.hr/vijesti/clanak/studenti-ne-ponavljaju-stare-greske-otkantali-su-zetoncice-i-rezimske-medije/2865495.aspx",
-      "published_utc": "2026-12-07T12:57:00+00:00"
-    },
-    {
-      "source": "Index.hr",
-      "title": "Puhovski: Ne mogu razumjeti kako Tomašević mjesec dana nije bio u Jankomiru",
-      "link": "https://www.index.hr/vijesti/clanak/puhovski-ne-mogu-razumjeti-kako-tomasevic-mjesec-dana-nije-bio-u-jankomiru/2865522.aspx",
-      "published_utc": "2026-12-07T12:55:00+00:00"
-    },
-    {
-      "source": "Index.hr",
-      "title": "Sindikati pomoraca s Vladom dogovorili povećanje plaća",
-      "link": "https://www.index.hr/vijesti/clanak/sindikati-pomoraca-s-vladom-dogovorili-povecanje-placa/2865528.aspx",
-      "published_utc": "2026-12-07T12:53:00+00:00"
-    },
-    {
-      "source": "N1 Hrvatska",
-      "title": "Kosor i Pusić o položaju žena u politici: \"Nekad su ružni komentari bili iznimka, danas su gotovo standard\"",
-      "link": "https://n1info.hr/vijesti/jadranka-kosor-vesna-pusic-polozaj-zena-u-politici/",
-      "published_utc": "2026-12-07T12:52:32+00:00"
-    },
-    {
-      "source": "Index.hr",
-      "title": "Doznajemo kako je uhvaćen elitni policajac koji je odavao tajne HDZ-ovcima",
-      "link": "https://www.index.hr/vijesti/clanak/doznajemo-kako-je-uhvacen-elitni-policajac-koji-je-odavao-tajne-hdzovcima/2865493.aspx",
-      "published_utc": "2026-12-07T12:51:00+00:00"
-    },
-    {
-      "source": "Index.hr",
-      "title": "Njemačka vojska godinama bila bez postrojbe protuzračne obrane. Sada je vraća",
-      "link": "https://www.index.hr/vijesti/clanak/njemacka-vojska-godinama-bila-bez-postrojbe-protuzracne-obrane-sada-je-vraca/2865524.aspx",
-      "published_utc": "2026-12-07T12:50:00+00:00"
-    },
-    {
-      "source": "Index.hr",
-      "title": "Njonjo o ratu u Ukrajini: Ne smiju se davati ustupci agresoru. Hrvatska to zna",
-      "link": "https://www.index.hr/vijesti/clanak/njonjo-o-ratu-u-ukrajini-ne-smiju-se-davati-ustupci-agresoru-hrvatska-to-zna/2865518.aspx",
-      "published_utc": "2026-12-07T12:43:00+00:00"
-    },
-    {
-      "source": "Index.hr",
-      "title": "Tomašević najavio poskupljenja u Zagrebu",
-      "link": "https://www.index.hr/vijesti/clanak/tomasevic-najavio-poskupljenja-u-zagrebu/2865521.aspx",
-      "published_utc": "2026-12-07T12:42:00+00:00"
-    },
-    {
-      "source": "Index.hr",
-      "title": "Habijan: EPPO je o istragama u Varaždinu trebao obavijestiti DORH",
-      "link": "https://www.index.hr/vijesti/clanak/habijan-eppo-je-o-istragama-u-varazdinu-trebao-obavijestiti-dorh/2865520.aspx",
-      "published_utc": "2026-12-07T12:42:00+00:00"
-    },
-    {
-      "source": "Google News HR",
-      "title": "Meghan reveals her and Prince Harry's royal kids' American accents on Christmas radio show - CBS News",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPd1ZNVF9nbGdkUkJVTDllNHVLakVXVmtHaFBKdG5vNTVoRGFTaXBFX1RVZWFpZTR2aVY0aW1fTFVxS3ZMbXF1b0s2TWFpNF90TEdmRmVVREU5LUJRd3d1T0RCYUxmczBHZ0JVV0c2aUQwRHdjdjVyM2FSTXZwNmFCU29pbnNRaEh0WVBCNVRLRlE2WUFQaVA1Ymx2c0VfX2VYbzlr?oc=5",
-      "published_utc": "2026-12-07T12:41:00+00:00"
-    },
-    {
-      "source": "N1 Hrvatska",
-      "title": "Orešković: Dobro došli u državu u kojoj na vlasti imamo brak između korupcije i fašizma",
-      "link": "https://n1info.hr/vijesti/oreskovic-hrvatska-pod-vlascu-korupcije-i-fasizma/",
-      "published_utc": "2026-12-07T12:40:54+00:00"
     }
   ]
 }
